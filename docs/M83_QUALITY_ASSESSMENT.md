@@ -1,0 +1,16 @@
+# MoneyWise M8.3 — Honest Internal Quality Assessment
+
+**Note:** Scores below are an honest, evidence-backed internal design & engineering assessment against the M8.3 100-point rubric—**not** external judging scores or human usability test claims. Physical-device testing, live VoiceOver/TalkBack, and unassisted student usability sessions are **NOT RUN**.
+
+| Dimension | Weight | Assessment | Evidence |
+|---|---:|---:|---|
+| Visual craftsmanship | 20 | **18 / 20** | Neutral Midnight & Lime palette, 0 hex leaks outside `tokens.css`, ambient radial hero depth, split-weight currency, concentric `GoalEmblem`, clean scam/scale/inflation SVGs. Deductions: `Practice` & secondary `FinanceTools` subforms still use compact stacked projection boxes rather than custom diagrams. |
+| Interaction craftsmanship | 15 | **14 / 15** | Tactile bottom-lip CTAs, fine-pointer hover micro-lift, live clickable Spending Donut, instant preset chips, sliding CSS segmented pills, sheet grabbers, reduced-motion safe. Deduction: drag-to-dismiss gesture on mobile bottom sheets not implemented. |
+| Motion design | 15 | **14 / 15** | Tokenized durations, spring sheets, GSAP SVG path-draw with `clearProps`, `ScaleDiagram` tilt & `PowerBars` height transitions, 3 recorded `.webm` clips, full reduced-motion parity. Deduction: hero digit odometer roll intentionally deferred for readability under rapid keypad entry. |
+| Brand distinctiveness | 10 | **9 / 10** | Unmistakable Midnight & Lime Hero + Allocation Ribbon + `GoalEmblem` quarter-tick medallion + original `EmptyWalletArt` + `ExploreMotif` + hexagonal crest. Deduction: typography still relies on system sans rather than a bespoke local display font. |
+| Student usability | 15 | **13 / 15** | Plain everyday wording, visual cause-and-effect in Before You Buy (`₹100 left / ₹250 from free`), empty-state clarity, 44px+ hit targets, exact educational math verified visually (`61%` purchasing power). Deduction: unverified with real students (`NOT RUN`). |
+| Financial storytelling | 10 | **9 / 10** | Hero money split ribbon, Before You Buy impact bar, Review delta pill, Grow compounding gradient, `PowerBars`, `ScaleDiagram`, `ScamCards`. Deduction: Review could offer a multi-week sparkline once more history accrues. |
+| Accessibility | 5 | **5 / 5** | WCAG AA contrast verified (caught & fixed amber `61%` dark-mode text + red scam badge contrast), keyboard focus cues preserved, single-string `MoneyAmount`, `aria-live` readouts, native radio controls, `prefers-reduced-motion` honored. *(Live screen-reader testing `NOT RUN`.)* |
+| Responsive quality | 5 | **5 / 5** | Automated zero horizontal overflow check across `320px`, `390px`, `768px`, and `1440px` on 8 routes; inspected actual rendered screenshots at all 4 breakpoints. *(Physical phones `NOT RUN`.)* |
+| Performance | 5 | **5 / 5** | **0** new runtime dependencies; `vite build` 217ms; initial JS `497.11 kB` / `159.99 kB` gz (`+2.03 kB` gz vs M8.2), CSS `75.44 kB` / `16.11 kB` gz (`+1.90 kB` gz), lazy GSAP `70.79 kB` / `27.81 kB` gz. |
+| **Total** | **100** | **92 / 100** | Aspiration was 95/100; remaining 3–8 points reflect honest deductions for unverified human/physical-device tests, deferred sheet drag gesture, system font fallback, and secondary sub-tool diagram depth. |

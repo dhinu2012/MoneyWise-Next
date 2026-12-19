@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "revision": 1,
+  "transactions": [
+    {
+      "type": "income",
+      "amountPaise": 150000,
+      "date": "2026-12-07",
+      "categoryId": "income-0",
+      "id": "demo-income",
+      "createdAt": "2026-12-13T06:30:00.275Z",
+      "updatedAt": "2026-12-13T06:30:00.275Z"
+    },
+    {
+      "type": "expense",
+      "amountPaise": 27000,
+      "date": "2026-12-13",
+      "categoryId": "expense-0",
+      "id": "demo-expense-0",
+      "createdAt": "2026-12-13T06:30:00.275Z",
+      "updatedAt": "2026-12-13T06:30:00.275Z"
+    },
+    {
+      "type": "expense",
+      "amountPaise": 15000,
+      "date": "2026-12-12",
+      "categoryId": "expense-1",
+      "id": "demo-expense-1",
+      "createdAt": "2026-12-13T06:30:00.275Z",
+      "updatedAt": "2026-12-13T06:30:00.275Z"
+    },
+    {
+      "type": "expense",
+      "amountPaise": 12000,
+      "date": "2026-12-11",
+      "categoryId": "expense-3",
+      "id": "demo-expense-2",
+      "createdAt": "2026-12-13T06:30:00.275Z",
+      "updatedAt": "2026-12-13T06:30:00.275Z"
+    },
+    {
+      "type": "expense",
+      "amountPaise": 6000,
+      "date": "2026-12-10",
+      "categoryId": "expense-2",
+      "id": "demo-expense-3",
+      "createdAt": "2026-12-13T06:30:00.275Z",
+      "updatedAt": "2026-12-13T06:30:00.275Z"
+    },
+    {
+      "type": "expense",
+      "amountPaise": 2000,
+      "date": "2026-12-13",
+      "categoryId": "expense-0",
+      "id": "small-0",
+      "createdAt": "2026-12-13T06:30:00.275Z",
+      "updatedAt": "2026-12-13T06:30:00.275Z",
+      "wallet": "cash",
+      "classification": "want",
+      "note": "Fictional canteen"
+    },
+    {
+      "type": "expense",
+      "amountPaise": 2500,
+      "date": "2026-12-13",
+      "categoryId": "expense-0",
+      "id": "small-1",
+      "createdAt": "2026-12-13T06:30:00.275Z",
+      "updatedAt": "2026-12-13T06:30:00.275Z",
+      "wallet": "cash",
+      "classification": "need",
+      "note": "Fictional canteen"
+    },
+    {
+      "type": "expense",
+      "amountPaise": 3000,
+      "date": "2026-12-13",
+      "categoryId": "expense-0",
+      "id": "small-2",
+      "createdAt": "2026-12-13T06:30:00.275Z",
+      "updatedAt": "2026-12-13T06:30:00.275Z",
+      "wallet": "cash",
+      "classification": "want",
+      "note": "Fictional canteen"
+    }
+  ],
+  "categories": [
+    {
+      "id": "income-0",
+      "type": "income",
+      "name": "Pocket money",
+      "archived": false,
+      "origin": "default"
+    },
+    {
+      "id": "income-1",
+      "type": "income",
+      "name": "Gifts",
+      "archived": false,
+      "origin": "default"
+    },
+    {
+      "id": "income-2",
+      "type": "income",
+      "name": "Rewards",
+      "archived": false,
+      "origin": "default"
+    },
+    {
+      "id": "income-3",
+      "type": "income",
+      "name": "Other",
+      "archived": false,
+      "origin": "default"
+    },
+    {
+      "id": "expense-0",
+      "type": "expense",
+      "name": "Food & snacks",
+      "archived": false,
+      "origin": "default"
+    },
+    {
+      "id": "expense-1",
+      "type": "expense",
+      "name": "Travel",
+      "archived": false,
+      "origin": "default"
+    },
+    {
+      "id": "expense-2",
+      "type": "expense",
+      "name": "Books & school supplies",
+      "archived": false,
+      "origin": "default"
+    },
+    {
+      "id": "expense-3",
+      "type": "expense",
+      "name": "Entertainment/gaming",
+      "archived": false,
+      "origin": "default"
+    },
+    {
+      "id": "expense-4",
+      "type": "expense",
+      "name": "Shopping",
+      "archived": false,
+      "origin": "default"
+    },
+    {
+      "id": "expense-5",
+      "type": "expense",
+      "name": "Other",
+      "archived": false,
+      "origin": "default"
+    }
+  ],
+  "goal": {
+    "title": "Headphones",
+    "targetPaise": 200000,
+    "deadline": "2027-01-02",
+    "id": "demo-goal",
+    "reservedPaise": 40000,
+    "milestonesEarned": []
+  },
+  "plan": {
+    "mode": "weekly",
+    "horizon": {
+      "manualDays": 7
+    },
+    "remainingEssentialPaise": 15000,
+    "expectedAllowancePaise": 150000,
+    "netSavingAssumption": {
+      "kind": "total",
+      "amountPaise": 100000
+    }
+  },
+  "budgets": [
+    {
+      "categoryId": "expense-0",
+      "monthlyLimitPaise": 38000
+    },
+    {
+      "categoryId": "expense-1",
+      "monthlyLimitPaise": 15000
+    }
+  ],
+  "wishlist": [
+    {
+      "id": "wish-notebook",
+      "label": "Notebook",
+      "amountPaise": 12000,
+      "reconsiderDate": "2026-12-13",
+      "createdAt": "2026-12-11T04:00:00.000Z",
+      "state": "planned"
+    }
+  ],
+  "preferences": {
+    "onboardingCompleted": true,
+    "dismissedInsightKeys": []
+  },
+  "achievementEvents": [],
+  "otherGoals": [
+    {
+      "id": "school-trip",
+      "title": "School trip",
+      "targetPaise": 90000,
+      "reservedPaise": 10000,
+      "milestonesEarned": [],
+      "deadline": "2027-02-05"
+    }
+  ],
+  "debts": [
+    {
+      "id": "team-a",
+      "label": "Team A",
+      "wallet": "digital",
+      "direction": "borrow",
+      "date": "2026-12-08",
+      "due": "2026-12-12",
+      "amountPaise": 12000,
+      "payments": [
+        {
+          "id": "paid-a",
+          "amountPaise": 3000,
+          "wallet": "digital",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "team-b",
+      "label": "Team B",
+      "wallet": "cash",
+      "direction": "lend",
+      "date": "2026-12-12",
+      "due": "2026-12-20",
+      "amountPaise": 3000,
+      "payments": []
+    }
+  ],
+  "templates": [
+    {
+      "id": "weekly-bus",
+      "type": "expense",
+      "categoryId": "expense-1",
+      "wallet": "cash",
+      "amountPaise": 2500,
+      "cadence": "weekly",
+      "start": "2026-12-13",
+      "paused": false,
+      "posted": [],
+      "note": "Weekly bus fare"
+    },
+    {
+      "id": "monthly-funds",
+      "type": "income",
+      "categoryId": "income-0",
+      "wallet": "digital",
+      "amountPaise": 150000,
+      "cadence": "monthly",
+      "start": "2026-12-31",
+      "paused": false,
+      "posted": []
+    }
+  ],
+  "transfers": [
+    {
+      "id": "wallet-cash",
+      "date": "2026-12-12",
+      "from": "general",
+      "to": "cash",
+      "amountPaise": 20000
+    },
+    {
+      "id": "wallet-digital",
+      "date": "2026-12-12",
+      "from": "general",
+      "to": "digital",
+      "amountPaise": 10000
+    }
+  ],
+  "points": [
+    {
+      "key": "learn-budget",
+      "earnedAt": "2026-12-12T04:00:00.000Z"
+    }
+  ]
+}

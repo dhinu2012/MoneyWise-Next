@@ -1,0 +1,801 @@
+width,theme,state,kind,samples,minimum_ratio,threshold,failures
+390,light,home-default,text,61,5.177,4.5,0
+390,light,home-default,icon,20,5.177,3,0
+390,light,home-default,bar,1,4.906,3,0
+390,light,home-default,edge,1,3.833,3,0
+390,light,home-default,plot,4,4.910,3,0
+390,light,money,text,21,5.662,4.5,0
+390,light,money,icon,1,15.129,3,0
+390,light,money,edge,2,3.833,3,0
+390,light,activity-default,text,58,5.177,4.5,0
+390,light,activity-default,icon,24,5.662,3,0
+390,light,activity-default,placeholder,1,5.662,4.5,0
+390,light,activity-default,edge,1,3.833,3,0
+390,light,filters,text,13,15.129,4.5,0
+390,light,filters,icon,1,15.129,3,0
+390,light,filters,edge,6,3.833,3,0
+390,light,calendar,text,72,5.662,4.5,0
+390,light,calendar,icon,3,15.129,3,0
+390,light,edit,text,58,4.871,4.5,0
+390,light,edit,icon,24,4.871,3,0
+390,light,edit,placeholder,1,5.662,4.5,0
+390,light,edit,edge,1,3.833,3,0
+390,light,delete,text,6,15.129,4.5,0
+390,light,delete,icon,1,15.129,3,0
+390,light,delete,edge,1,3.833,3,0
+390,light,plan-default,text,42,5.177,4.5,0
+390,light,plan-default,icon,30,5.702,3,0
+390,light,plan-default,bar,1,4.906,3,0
+390,light,plan-default,edge,1,3.833,3,0
+390,light,Edit goal,text,23,6.574,4.5,0
+390,light,Edit goal,icon,3,15.129,3,0
+390,light,Edit goal,placeholder,2,5.662,4.5,0
+390,light,Edit goal,edge,3,3.833,3,0
+390,light,Add to savings,text,21,15.129,4.5,0
+390,light,Add to savings,icon,3,15.129,3,0
+390,light,Add to savings,placeholder,1,5.662,4.5,0
+390,light,Add to savings,edge,1,3.833,3,0
+390,light,Use savings,text,20,15.129,4.5,0
+390,light,Use savings,icon,3,15.129,3,0
+390,light,Use savings,placeholder,1,5.662,4.5,0
+390,light,Use savings,edge,1,3.833,3,0
+390,light,insights-default,text,47,5.177,4.5,0
+390,light,insights-default,icon,14,5.702,3,0
+390,light,insights-default,bar,7,4.620,3,0
+390,light,settings-default,text,41,5.177,4.5,0
+390,light,settings-default,icon,8,11.730,3,0
+390,light,settings-default,edge,8,3.505,3,0
+390,light,grow-default,text,45,5.177,4.5,0
+390,light,grow-default,icon,22,5.702,3,0
+390,light,grow-default,plot,2,5.370,3,0
+390,light,grow-default,edge,7,3.833,3,0
+390,light,growth-loss,text,45,5.177,4.5,0
+390,light,growth-loss,icon,22,5.702,3,0
+390,light,growth-loss,plot,2,5.370,3,0
+390,light,growth-loss,edge,7,3.833,3,0
+390,light,Start earlier,text,21,5.662,4.5,0
+390,light,Start earlier,icon,1,15.129,3,0
+390,light,Start earlier,edge,5,3.833,3,0
+390,light,What if it loses value?,text,10,15.129,4.5,0
+390,light,What if it loses value?,icon,1,15.129,3,0
+390,light,What if it loses value?,edge,1,3.833,3,0
+390,light,Ways to save and invest,text,12,15.129,4.5,0
+390,light,Ways to save and invest,icon,1,15.129,3,0
+390,light,Prices rise over time,text,11,15.129,4.5,0
+390,light,Prices rise over time,icon,1,15.129,3,0
+390,light,Prices rise over time,edge,3,3.833,3,0
+390,light,Prices rise over time,bar,2,4.906,3,0
+390,light,Spread your money,text,9,5.662,4.5,0
+390,light,Spread your money,icon,1,15.129,3,0
+390,light,Spread your money,edge,2,3.833,3,0
+390,light,Spread your money,allocation,2,5.370,3,0
+390,light,Spot a scam,text,12,15.129,4.5,0
+390,light,Spot a scam,icon,1,15.129,3,0
+390,light,Spot a scam,edge,2,3.833,3,0
+390,light,sandbox,text,20,13.016,4.5,0
+390,light,sandbox,icon,1,15.129,3,0
+390,light,sandbox,edge,4,3.833,3,0
+390,light,sandbox,allocation,2,5.370,3,0
+390,light,forecast-default,text,26,5.177,4.5,0
+390,light,forecast-default,icon,8,11.730,3,0
+390,light,forecast-default,plot,1,4.906,3,0
+390,light,forecast-default,edge,1,3.833,3,0
+390,light,assumptions,text,8,15.129,4.5,0
+390,light,assumptions,icon,1,15.129,3,0
+390,light,assumptions,placeholder,1,5.662,4.5,0
+390,light,assumptions,edge,2,3.833,3,0
+390,light,daily,text,88,5.662,4.5,0
+390,light,daily,icon,1,15.129,3,0
+390,light,what-if-default,text,23,5.177,4.5,0
+390,light,what-if-default,icon,8,11.730,3,0
+390,light,what-if-default,edge,3,3.833,3,0
+390,light,what-if-default,bar,1,5.702,3,0
+390,light,quick-add-default,text,41,5.662,4.5,0
+390,light,quick-add-default,icon,9,5.702,3,0
+390,light,quick-add-default,placeholder,3,5.662,4.5,0
+390,light,quick-add-default,edge,12,3.833,3,0
+390,light,quick-add-food,text,41,5.662,4.5,0
+390,light,quick-add-food,icon,9,5.702,3,0
+390,light,quick-add-food,placeholder,3,5.662,4.5,0
+390,light,quick-add-food,edge,12,3.833,3,0
+390,light,picker,text,4,11.730,4.5,0
+390,light,picker,icon,2,11.730,3,0
+390,light,repeat,text,43,5.662,4.5,0
+390,light,repeat,icon,9,5.702,3,0
+390,light,repeat,placeholder,3,5.662,4.5,0
+390,light,repeat,edge,12,3.833,3,0
+390,light,notes,text,27,5.662,4.5,0
+390,light,notes,icon,7,5.702,3,0
+390,light,notes,placeholder,3,5.662,4.5,0
+390,light,notes,edge,12,3.833,3,0
+390,light,invalid,text,42,5.662,4.5,0
+390,light,invalid,icon,9,5.702,3,0
+390,light,invalid,placeholder,3,5.662,4.5,0
+390,light,invalid,edge,12,3.833,3,0
+390,light,discard,text,4,6.574,4.5,0
+390,light,discard,icon,1,15.129,3,0
+390,light,discard,edge,1,3.833,3,0
+390,light,buy-default,text,20,5.177,4.5,0
+390,light,buy-default,icon,9,11.730,3,0
+390,light,buy-default,placeholder,1,5.662,4.5,0
+390,light,buy-default,edge,2,3.833,3,0
+390,light,buy-price-100,text,56,4.871,4.5,0
+390,light,buy-price-100,icon,13,6.268,3,0
+390,light,buy-price-100,placeholder,1,5.662,4.5,0
+390,light,buy-price-100,edge,5,3.505,3,0
+390,light,buy-price-100,bar,2,7.277,3,0
+390,light,buy-price-250,text,59,4.871,4.5,0
+390,light,buy-price-250,icon,13,5.794,3,0
+390,light,buy-price-250,placeholder,1,5.662,4.5,0
+390,light,buy-price-250,edge,6,3.505,3,0
+390,light,buy-price-250,bar,2,7.277,3,0
+390,light,buy-price-400,text,62,4.871,4.5,0
+390,light,buy-price-400,icon,13,5.794,3,0
+390,light,buy-price-400,placeholder,1,5.662,4.5,0
+390,light,buy-price-400,edge,6,3.505,3,0
+390,light,buy-price-400,bar,2,7.277,3,0
+390,light,purchase-details,text,22,5.662,4.5,0
+390,light,purchase-details,icon,1,15.129,3,0
+390,light,save-later,text,9,5.662,4.5,0
+390,light,save-later,icon,1,15.129,3,0
+390,light,save-later,edge,4,3.833,3,0
+390,light,release,text,9,15.129,4.5,0
+390,light,release,icon,1,15.129,3,0
+390,light,release,edge,1,3.833,3,0
+390,light,buy-price-1000,text,63,4.871,4.5,0
+390,light,buy-price-1000,icon,13,5.706,3,0
+390,light,buy-price-1000,placeholder,1,5.662,4.5,0
+390,light,buy-price-1000,edge,5,3.505,3,0
+390,light,buy-price-1000,bar,2,7.277,3,0
+390,light,progress-default,text,47,5.177,4.5,0
+390,light,progress-default,icon,8,11.730,3,0
+390,light,progress-default,bar,1,5.138,3,0
+390,light,progress-default,edge,5,3.505,3,0
+390,light,learning,text,47,5.177,4.5,0
+390,light,learning,icon,8,11.730,3,0
+390,light,learning,bar,1,5.138,3,0
+390,light,learning,edge,5,3.505,3,0
+390,light,goals-default,text,36,5.177,4.5,0
+390,light,goals-default,icon,8,11.730,3,0
+390,light,goals-default,edge,6,3.298,3,0
+390,light,wallets-default,text,31,5.177,4.5,0
+390,light,wallets-default,icon,8,11.730,3,0
+390,light,wallets-default,edge,4,3.833,3,0
+390,light,debts-default,text,27,5.177,4.5,0
+390,light,debts-default,icon,8,11.730,3,0
+390,light,debts-default,edge,2,3.833,3,0
+390,light,review-repayment,text,6,15.129,4.5,0
+390,light,review-repayment,icon,1,15.129,3,0
+390,light,review-repayment,edge,1,3.833,3,0
+390,light,regular-default,text,26,5.177,4.5,0
+390,light,regular-default,icon,8,11.730,3,0
+390,light,regular-default,edge,1,3.298,3,0
+390,light,limits-default,text,27,5.177,4.5,0
+390,light,limits-default,icon,8,11.730,3,0
+390,light,limits-default,edge,3,3.505,3,0
+390,light,wishlist-default,text,16,5.177,4.5,0
+390,light,wishlist-default,icon,8,11.730,3,0
+390,light,wishlist-default,edge,1,3.505,3,0
+390,light,spending-default,text,28,5.177,4.5,0
+390,light,spending-default,icon,9,5.702,3,0
+390,light,spending-default,bar,4,4.620,3,0
+390,light,costs,text,22,5.662,4.5,0
+390,light,costs,icon,1,15.129,3,0
+390,light,costs,placeholder,2,5.662,4.5,0
+390,light,costs,edge,7,3.833,3,0
+390,light,feasibility-default,text,20,5.177,4.5,0
+390,light,feasibility-default,icon,10,5.702,3,0
+390,light,feasibility-default,edge,1,3.833,3,0
+390,light,breakdown-default,text,28,5.177,4.5,0
+390,light,breakdown-default,icon,8,11.730,3,0
+390,light,breakdown-default,plot,4,5.370,3,0
+390,light,observations-default,text,21,5.177,4.5,0
+390,light,observations-default,icon,8,11.730,3,0
+390,light,saved,text,65,5.177,4.5,0
+390,light,saved,icon,20,5.177,3,0
+390,light,saved,bar,1,4.906,3,0
+390,light,saved,edge,1,3.833,3,0
+390,light,saved,plot,4,4.910,3,0
+390,light,progress-earned,text,49,4.871,4.5,0
+390,light,progress-earned,icon,8,11.730,3,0
+390,light,progress-earned,bar,1,5.138,3,0
+390,light,progress-earned,edge,5,3.505,3,0
+390,dark,home-default,text,61,7.479,4.5,0
+390,dark,home-default,icon,20,8.539,3,0
+390,dark,home-default,bar,1,7.944,3,0
+390,dark,home-default,edge,1,4.702,3,0
+390,dark,home-default,plot,4,9.074,3,0
+390,dark,money,text,21,6.548,4.5,0
+390,dark,money,icon,1,12.112,3,0
+390,dark,money,edge,2,4.116,3,0
+390,dark,activity-default,text,58,7.479,4.5,0
+390,dark,activity-default,icon,24,7.476,3,0
+390,dark,activity-default,placeholder,1,7.479,4.5,0
+390,dark,activity-default,edge,1,4.702,3,0
+390,dark,filters,text,13,11.730,4.5,0
+390,dark,filters,icon,1,12.112,3,0
+390,dark,filters,edge,6,4.116,3,0
+390,dark,calendar,text,72,6.548,4.5,0
+390,dark,calendar,icon,3,12.112,3,0
+390,dark,edit,text,58,6.292,4.5,0
+390,dark,edit,icon,24,6.292,3,0
+390,dark,edit,placeholder,1,7.479,4.5,0
+390,dark,edit,edge,1,4.702,3,0
+390,dark,delete,text,6,11.730,4.5,0
+390,dark,delete,icon,1,12.112,3,0
+390,dark,delete,edge,1,4.116,3,0
+390,dark,plan-default,text,42,7.479,4.5,0
+390,dark,plan-default,icon,30,9.442,3,0
+390,dark,plan-default,bar,1,7.944,3,0
+390,dark,plan-default,edge,1,4.702,3,0
+390,dark,Edit goal,text,23,7.792,4.5,0
+390,dark,Edit goal,icon,3,12.112,3,0
+390,dark,Edit goal,placeholder,2,7.479,4.5,0
+390,dark,Edit goal,edge,3,4.116,3,0
+390,dark,Add to savings,text,21,11.730,4.5,0
+390,dark,Add to savings,icon,3,12.112,3,0
+390,dark,Add to savings,placeholder,1,7.479,4.5,0
+390,dark,Add to savings,edge,1,4.116,3,0
+390,dark,Use savings,text,20,11.730,4.5,0
+390,dark,Use savings,icon,3,12.112,3,0
+390,dark,Use savings,placeholder,1,7.479,4.5,0
+390,dark,Use savings,edge,1,4.116,3,0
+390,dark,insights-default,text,47,7.479,4.5,0
+390,dark,insights-default,icon,14,9.442,3,0
+390,dark,insights-default,bar,7,6.687,3,0
+390,dark,settings-default,text,41,8.539,4.5,0
+390,dark,settings-default,icon,8,11.730,3,0
+390,dark,settings-default,edge,8,5.368,3,0
+390,dark,grow-default,text,45,7.479,4.5,0
+390,dark,grow-default,icon,22,9.442,3,0
+390,dark,grow-default,plot,2,9.149,3,0
+390,dark,grow-default,edge,7,4.702,3,0
+390,dark,growth-loss,text,45,7.479,4.5,0
+390,dark,growth-loss,icon,22,9.442,3,0
+390,dark,growth-loss,plot,2,9.149,3,0
+390,dark,growth-loss,edge,7,4.702,3,0
+390,dark,Start earlier,text,21,6.548,4.5,0
+390,dark,Start earlier,icon,1,12.112,3,0
+390,dark,Start earlier,edge,5,4.116,3,0
+390,dark,What if it loses value?,text,10,12.112,4.5,0
+390,dark,What if it loses value?,icon,1,12.112,3,0
+390,dark,What if it loses value?,edge,1,4.116,3,0
+390,dark,Ways to save and invest,text,12,12.112,4.5,0
+390,dark,Ways to save and invest,icon,1,12.112,3,0
+390,dark,Prices rise over time,text,11,12.112,4.5,0
+390,dark,Prices rise over time,icon,1,12.112,3,0
+390,dark,Prices rise over time,edge,3,4.116,3,0
+390,dark,Prices rise over time,bar,2,7.944,3,0
+390,dark,Spread your money,text,9,6.548,4.5,0
+390,dark,Spread your money,icon,1,12.112,3,0
+390,dark,Spread your money,edge,2,4.116,3,0
+390,dark,Spread your money,allocation,2,8.010,3,0
+390,dark,Spot a scam,text,12,12.112,4.5,0
+390,dark,Spot a scam,icon,1,12.112,3,0
+390,dark,Spot a scam,edge,2,4.116,3,0
+390,dark,sandbox,text,20,11.638,4.5,0
+390,dark,sandbox,icon,1,12.112,3,0
+390,dark,sandbox,edge,4,4.116,3,0
+390,dark,sandbox,allocation,2,8.010,3,0
+390,dark,forecast-default,text,26,8.539,4.5,0
+390,dark,forecast-default,icon,8,11.730,3,0
+390,dark,forecast-default,plot,1,7.944,3,0
+390,dark,forecast-default,edge,1,4.702,3,0
+390,dark,assumptions,text,8,11.730,4.5,0
+390,dark,assumptions,icon,1,12.112,3,0
+390,dark,assumptions,placeholder,1,7.479,4.5,0
+390,dark,assumptions,edge,2,4.116,3,0
+390,dark,daily,text,88,6.548,4.5,0
+390,dark,daily,icon,1,12.112,3,0
+390,dark,what-if-default,text,23,7.479,4.5,0
+390,dark,what-if-default,icon,8,11.730,3,0
+390,dark,what-if-default,edge,3,4.702,3,0
+390,dark,what-if-default,bar,1,9.442,3,0
+390,dark,quick-add-default,text,41,6.548,4.5,0
+390,dark,quick-add-default,icon,9,8.267,3,0
+390,dark,quick-add-default,placeholder,3,7.479,4.5,0
+390,dark,quick-add-default,edge,12,4.116,3,0
+390,dark,quick-add-food,text,41,6.548,4.5,0
+390,dark,quick-add-food,icon,9,8.267,3,0
+390,dark,quick-add-food,placeholder,3,7.479,4.5,0
+390,dark,quick-add-food,edge,12,4.116,3,0
+390,dark,picker,text,4,11.730,4.5,0
+390,dark,picker,icon,2,11.730,3,0
+390,dark,repeat,text,43,6.548,4.5,0
+390,dark,repeat,icon,9,8.267,3,0
+390,dark,repeat,placeholder,3,7.479,4.5,0
+390,dark,repeat,edge,12,4.116,3,0
+390,dark,notes,text,27,6.548,4.5,0
+390,dark,notes,icon,7,8.267,3,0
+390,dark,notes,placeholder,3,7.479,4.5,0
+390,dark,notes,edge,12,4.116,3,0
+390,dark,invalid,text,42,6.548,4.5,0
+390,dark,invalid,icon,9,8.267,3,0
+390,dark,invalid,placeholder,3,7.479,4.5,0
+390,dark,invalid,edge,12,4.116,3,0
+390,dark,discard,text,4,7.792,4.5,0
+390,dark,discard,icon,1,12.112,3,0
+390,dark,discard,edge,1,4.116,3,0
+390,dark,buy-default,text,20,7.479,4.5,0
+390,dark,buy-default,icon,9,11.730,3,0
+390,dark,buy-default,placeholder,1,7.479,4.5,0
+390,dark,buy-default,edge,2,4.702,3,0
+390,dark,buy-price-100,text,56,6.292,4.5,0
+390,dark,buy-price-100,icon,13,7.476,3,0
+390,dark,buy-price-100,placeholder,1,7.479,4.5,0
+390,dark,buy-price-100,edge,5,4.702,3,0
+390,dark,buy-price-100,bar,2,9.404,3,0
+390,dark,buy-price-250,text,59,6.292,4.5,0
+390,dark,buy-price-250,icon,13,7.922,3,0
+390,dark,buy-price-250,placeholder,1,7.479,4.5,0
+390,dark,buy-price-250,edge,6,4.702,3,0
+390,dark,buy-price-250,bar,2,9.404,3,0
+390,dark,buy-price-400,text,62,6.292,4.5,0
+390,dark,buy-price-400,icon,13,7.922,3,0
+390,dark,buy-price-400,placeholder,1,7.479,4.5,0
+390,dark,buy-price-400,edge,6,4.702,3,0
+390,dark,buy-price-400,bar,2,9.404,3,0
+390,dark,purchase-details,text,22,6.548,4.5,0
+390,dark,purchase-details,icon,1,12.112,3,0
+390,dark,save-later,text,9,6.548,4.5,0
+390,dark,save-later,icon,1,12.112,3,0
+390,dark,save-later,edge,4,4.116,3,0
+390,dark,release,text,9,11.730,4.5,0
+390,dark,release,icon,1,12.112,3,0
+390,dark,release,edge,1,4.116,3,0
+390,dark,buy-price-1000,text,63,6.292,4.5,0
+390,dark,buy-price-1000,icon,13,7.479,3,0
+390,dark,buy-price-1000,placeholder,1,7.479,4.5,0
+390,dark,buy-price-1000,edge,5,4.702,3,0
+390,dark,buy-price-1000,bar,2,9.404,3,0
+390,dark,progress-default,text,47,7.479,4.5,0
+390,dark,progress-default,icon,8,11.730,3,0
+390,dark,progress-default,bar,1,5.138,3,0
+390,dark,progress-default,edge,5,5.368,3,0
+390,dark,learning,text,47,7.479,4.5,0
+390,dark,learning,icon,8,11.730,3,0
+390,dark,learning,bar,1,5.138,3,0
+390,dark,learning,edge,5,5.368,3,0
+390,dark,goals-default,text,36,8.539,4.5,0
+390,dark,goals-default,icon,8,11.730,3,0
+390,dark,goals-default,edge,6,3.956,3,0
+390,dark,wallets-default,text,31,8.539,4.5,0
+390,dark,wallets-default,icon,8,11.730,3,0
+390,dark,wallets-default,edge,4,4.702,3,0
+390,dark,debts-default,text,27,8.539,4.5,0
+390,dark,debts-default,icon,8,11.730,3,0
+390,dark,debts-default,edge,2,4.702,3,0
+390,dark,review-repayment,text,6,11.730,4.5,0
+390,dark,review-repayment,icon,1,12.112,3,0
+390,dark,review-repayment,edge,1,4.116,3,0
+390,dark,regular-default,text,26,7.488,4.5,0
+390,dark,regular-default,icon,8,11.730,3,0
+390,dark,regular-default,edge,1,3.956,3,0
+390,dark,limits-default,text,27,8.539,4.5,0
+390,dark,limits-default,icon,8,11.730,3,0
+390,dark,limits-default,edge,3,5.368,3,0
+390,dark,wishlist-default,text,11,8.539,4.5,0
+390,dark,wishlist-default,icon,8,11.730,3,0
+390,dark,spending-default,text,28,7.479,4.5,0
+390,dark,spending-default,icon,9,9.442,3,0
+390,dark,spending-default,bar,4,6.687,3,0
+390,dark,costs,text,22,6.548,4.5,0
+390,dark,costs,icon,1,12.112,3,0
+390,dark,costs,placeholder,2,7.479,4.5,0
+390,dark,costs,edge,7,4.116,3,0
+390,dark,feasibility-default,text,20,8.539,4.5,0
+390,dark,feasibility-default,icon,10,9.442,3,0
+390,dark,feasibility-default,edge,1,4.702,3,0
+390,dark,breakdown-default,text,28,7.479,4.5,0
+390,dark,breakdown-default,icon,8,11.730,3,0
+390,dark,breakdown-default,plot,4,7.948,3,0
+390,dark,observations-default,text,21,7.479,4.5,0
+390,dark,observations-default,icon,8,11.730,3,0
+390,dark,saved,text,65,7.479,4.5,0
+390,dark,saved,icon,20,8.539,3,0
+390,dark,saved,bar,1,7.944,3,0
+390,dark,saved,edge,1,4.702,3,0
+390,dark,saved,plot,4,9.074,3,0
+390,dark,progress-earned,text,49,6.292,4.5,0
+390,dark,progress-earned,icon,8,11.730,3,0
+390,dark,progress-earned,bar,1,5.138,3,0
+390,dark,progress-earned,edge,5,5.368,3,0
+1440,light,home-default,text,62,5.177,4.5,0
+1440,light,home-default,icon,20,5.177,3,0
+1440,light,home-default,bar,1,4.906,3,0
+1440,light,home-default,edge,1,3.833,3,0
+1440,light,home-default,plot,4,4.910,3,0
+1440,light,money,text,21,5.662,4.5,0
+1440,light,money,icon,1,15.129,3,0
+1440,light,money,edge,2,3.833,3,0
+1440,light,activity-default,text,59,5.177,4.5,0
+1440,light,activity-default,icon,24,5.662,3,0
+1440,light,activity-default,placeholder,1,5.662,4.5,0
+1440,light,activity-default,edge,1,3.833,3,0
+1440,light,filters,text,13,15.129,4.5,0
+1440,light,filters,icon,1,15.129,3,0
+1440,light,filters,edge,6,3.833,3,0
+1440,light,calendar,text,72,5.662,4.5,0
+1440,light,calendar,icon,3,15.129,3,0
+1440,light,edit,text,59,4.871,4.5,0
+1440,light,edit,icon,24,4.871,3,0
+1440,light,edit,placeholder,1,5.662,4.5,0
+1440,light,edit,edge,1,3.833,3,0
+1440,light,delete,text,6,15.129,4.5,0
+1440,light,delete,icon,1,15.129,3,0
+1440,light,delete,edge,1,3.833,3,0
+1440,light,plan-default,text,43,5.177,4.5,0
+1440,light,plan-default,icon,30,5.702,3,0
+1440,light,plan-default,bar,1,4.906,3,0
+1440,light,plan-default,edge,1,3.833,3,0
+1440,light,Edit goal,text,9,6.574,4.5,0
+1440,light,Edit goal,icon,1,15.129,3,0
+1440,light,Edit goal,placeholder,2,5.662,4.5,0
+1440,light,Edit goal,edge,3,3.833,3,0
+1440,light,Add to savings,text,7,15.129,4.5,0
+1440,light,Add to savings,icon,1,15.129,3,0
+1440,light,Add to savings,placeholder,1,5.662,4.5,0
+1440,light,Add to savings,edge,1,3.833,3,0
+1440,light,Use savings,text,6,15.129,4.5,0
+1440,light,Use savings,icon,1,15.129,3,0
+1440,light,Use savings,placeholder,1,5.662,4.5,0
+1440,light,Use savings,edge,1,3.833,3,0
+1440,light,insights-default,text,48,5.177,4.5,0
+1440,light,insights-default,icon,14,5.702,3,0
+1440,light,insights-default,bar,7,4.620,3,0
+1440,light,settings-default,text,42,5.177,4.5,0
+1440,light,settings-default,icon,8,11.730,3,0
+1440,light,settings-default,edge,8,3.505,3,0
+1440,light,grow-default,text,46,5.177,4.5,0
+1440,light,grow-default,icon,22,5.702,3,0
+1440,light,grow-default,plot,2,5.370,3,0
+1440,light,grow-default,edge,7,3.833,3,0
+1440,light,growth-loss,text,46,5.177,4.5,0
+1440,light,growth-loss,icon,22,5.702,3,0
+1440,light,growth-loss,plot,2,5.370,3,0
+1440,light,growth-loss,edge,7,3.833,3,0
+1440,light,Start earlier,text,21,5.662,4.5,0
+1440,light,Start earlier,icon,1,15.129,3,0
+1440,light,Start earlier,edge,5,3.833,3,0
+1440,light,What if it loses value?,text,10,15.129,4.5,0
+1440,light,What if it loses value?,icon,1,15.129,3,0
+1440,light,What if it loses value?,edge,1,3.833,3,0
+1440,light,Ways to save and invest,text,12,15.129,4.5,0
+1440,light,Ways to save and invest,icon,1,15.129,3,0
+1440,light,Prices rise over time,text,11,15.129,4.5,0
+1440,light,Prices rise over time,icon,1,15.129,3,0
+1440,light,Prices rise over time,edge,3,3.833,3,0
+1440,light,Prices rise over time,bar,2,4.906,3,0
+1440,light,Spread your money,text,9,5.662,4.5,0
+1440,light,Spread your money,icon,1,15.129,3,0
+1440,light,Spread your money,edge,2,3.833,3,0
+1440,light,Spread your money,allocation,2,5.370,3,0
+1440,light,Spot a scam,text,12,15.129,4.5,0
+1440,light,Spot a scam,icon,1,15.129,3,0
+1440,light,Spot a scam,edge,2,3.833,3,0
+1440,light,sandbox,text,20,13.016,4.5,0
+1440,light,sandbox,icon,1,15.129,3,0
+1440,light,sandbox,edge,4,3.833,3,0
+1440,light,sandbox,allocation,2,5.370,3,0
+1440,light,forecast-default,text,27,5.177,4.5,0
+1440,light,forecast-default,icon,8,11.730,3,0
+1440,light,forecast-default,plot,1,4.906,3,0
+1440,light,forecast-default,edge,1,3.833,3,0
+1440,light,assumptions,text,8,15.129,4.5,0
+1440,light,assumptions,icon,1,15.129,3,0
+1440,light,assumptions,placeholder,1,5.662,4.5,0
+1440,light,assumptions,edge,2,3.833,3,0
+1440,light,daily,text,88,5.662,4.5,0
+1440,light,daily,icon,1,15.129,3,0
+1440,light,what-if-default,text,24,5.177,4.5,0
+1440,light,what-if-default,icon,8,11.730,3,0
+1440,light,what-if-default,edge,3,3.833,3,0
+1440,light,what-if-default,bar,1,5.702,3,0
+1440,light,quick-add-default,text,27,5.662,4.5,0
+1440,light,quick-add-default,icon,7,5.702,3,0
+1440,light,quick-add-default,placeholder,3,5.662,4.5,0
+1440,light,quick-add-default,edge,12,3.833,3,0
+1440,light,quick-add-food,text,27,5.662,4.5,0
+1440,light,quick-add-food,icon,7,5.702,3,0
+1440,light,quick-add-food,placeholder,3,5.662,4.5,0
+1440,light,quick-add-food,edge,12,3.833,3,0
+1440,light,picker,text,4,11.730,4.5,0
+1440,light,picker,icon,2,11.730,3,0
+1440,light,repeat,text,29,5.662,4.5,0
+1440,light,repeat,icon,7,5.702,3,0
+1440,light,repeat,placeholder,3,5.662,4.5,0
+1440,light,repeat,edge,12,3.833,3,0
+1440,light,notes,text,27,5.662,4.5,0
+1440,light,notes,icon,7,5.702,3,0
+1440,light,notes,placeholder,3,5.662,4.5,0
+1440,light,notes,edge,12,3.833,3,0
+1440,light,invalid,text,28,5.662,4.5,0
+1440,light,invalid,icon,7,5.702,3,0
+1440,light,invalid,placeholder,3,5.662,4.5,0
+1440,light,invalid,edge,12,3.833,3,0
+1440,light,discard,text,4,6.574,4.5,0
+1440,light,discard,icon,1,15.129,3,0
+1440,light,discard,edge,1,3.833,3,0
+1440,light,buy-default,text,10,11.730,4.5,0
+1440,light,buy-default,icon,8,11.730,3,0
+1440,light,buy-price-100,text,43,4.871,4.5,0
+1440,light,buy-price-100,icon,11,6.268,3,0
+1440,light,buy-price-100,placeholder,1,5.662,4.5,0
+1440,light,buy-price-100,edge,5,3.505,3,0
+1440,light,buy-price-100,bar,2,7.277,3,0
+1440,light,buy-price-250,text,46,4.871,4.5,0
+1440,light,buy-price-250,icon,11,5.794,3,0
+1440,light,buy-price-250,placeholder,1,5.662,4.5,0
+1440,light,buy-price-250,edge,6,3.505,3,0
+1440,light,buy-price-250,bar,2,7.277,3,0
+1440,light,buy-price-400,text,49,4.871,4.5,0
+1440,light,buy-price-400,icon,11,5.794,3,0
+1440,light,buy-price-400,placeholder,1,5.662,4.5,0
+1440,light,buy-price-400,edge,6,3.505,3,0
+1440,light,buy-price-400,bar,2,7.277,3,0
+1440,light,purchase-details,text,22,5.662,4.5,0
+1440,light,purchase-details,icon,1,15.129,3,0
+1440,light,save-later,text,9,5.662,4.5,0
+1440,light,save-later,icon,1,15.129,3,0
+1440,light,save-later,edge,4,3.833,3,0
+1440,light,release,text,9,15.129,4.5,0
+1440,light,release,icon,1,15.129,3,0
+1440,light,release,edge,1,3.833,3,0
+1440,light,buy-price-1000,text,50,4.871,4.5,0
+1440,light,buy-price-1000,icon,11,5.706,3,0
+1440,light,buy-price-1000,placeholder,1,5.662,4.5,0
+1440,light,buy-price-1000,edge,5,3.505,3,0
+1440,light,buy-price-1000,bar,2,7.277,3,0
+1440,light,progress-default,text,48,5.177,4.5,0
+1440,light,progress-default,icon,8,11.730,3,0
+1440,light,progress-default,bar,1,5.138,3,0
+1440,light,progress-default,edge,5,3.505,3,0
+1440,light,learning,text,48,5.177,4.5,0
+1440,light,learning,icon,8,11.730,3,0
+1440,light,learning,bar,1,5.138,3,0
+1440,light,learning,edge,5,3.505,3,0
+1440,light,goals-default,text,37,5.177,4.5,0
+1440,light,goals-default,icon,8,11.730,3,0
+1440,light,goals-default,edge,6,3.298,3,0
+1440,light,wallets-default,text,32,5.177,4.5,0
+1440,light,wallets-default,icon,8,11.730,3,0
+1440,light,wallets-default,edge,4,3.833,3,0
+1440,light,debts-default,text,28,5.177,4.5,0
+1440,light,debts-default,icon,8,11.730,3,0
+1440,light,debts-default,edge,2,3.833,3,0
+1440,light,review-repayment,text,6,15.129,4.5,0
+1440,light,review-repayment,icon,1,15.129,3,0
+1440,light,review-repayment,edge,1,3.833,3,0
+1440,light,regular-default,text,27,5.177,4.5,0
+1440,light,regular-default,icon,8,11.730,3,0
+1440,light,regular-default,edge,1,3.298,3,0
+1440,light,limits-default,text,12,5.177,4.5,0
+1440,light,limits-default,icon,8,11.730,3,0
+1440,light,wishlist-default,text,17,5.177,4.5,0
+1440,light,wishlist-default,icon,8,11.730,3,0
+1440,light,wishlist-default,edge,1,3.505,3,0
+1440,light,spending-default,text,29,5.177,4.5,0
+1440,light,spending-default,icon,9,5.702,3,0
+1440,light,spending-default,bar,4,4.620,3,0
+1440,light,costs,text,22,5.662,4.5,0
+1440,light,costs,icon,1,15.129,3,0
+1440,light,costs,placeholder,2,5.662,4.5,0
+1440,light,costs,edge,7,3.833,3,0
+1440,light,feasibility-default,text,21,5.177,4.5,0
+1440,light,feasibility-default,icon,10,5.702,3,0
+1440,light,feasibility-default,edge,1,3.833,3,0
+1440,light,breakdown-default,text,29,5.177,4.5,0
+1440,light,breakdown-default,icon,8,11.730,3,0
+1440,light,breakdown-default,plot,4,5.370,3,0
+1440,light,observations-default,text,22,5.177,4.5,0
+1440,light,observations-default,icon,8,11.730,3,0
+1440,light,saved,text,66,5.177,4.5,0
+1440,light,saved,icon,20,5.177,3,0
+1440,light,saved,bar,1,4.906,3,0
+1440,light,saved,edge,1,3.833,3,0
+1440,light,saved,plot,4,4.910,3,0
+1440,light,progress-earned,text,50,4.871,4.5,0
+1440,light,progress-earned,icon,8,11.730,3,0
+1440,light,progress-earned,bar,1,5.138,3,0
+1440,light,progress-earned,edge,5,3.505,3,0
+1440,dark,home-default,text,62,7.479,4.5,0
+1440,dark,home-default,icon,20,8.539,3,0
+1440,dark,home-default,bar,1,7.944,3,0
+1440,dark,home-default,edge,1,4.702,3,0
+1440,dark,home-default,plot,4,9.074,3,0
+1440,dark,money,text,21,6.548,4.5,0
+1440,dark,money,icon,1,12.112,3,0
+1440,dark,money,edge,2,4.116,3,0
+1440,dark,activity-default,text,59,7.479,4.5,0
+1440,dark,activity-default,icon,24,7.476,3,0
+1440,dark,activity-default,placeholder,1,7.479,4.5,0
+1440,dark,activity-default,edge,1,4.702,3,0
+1440,dark,filters,text,13,11.730,4.5,0
+1440,dark,filters,icon,1,12.112,3,0
+1440,dark,filters,edge,6,4.116,3,0
+1440,dark,calendar,text,72,6.548,4.5,0
+1440,dark,calendar,icon,3,12.112,3,0
+1440,dark,edit,text,59,6.292,4.5,0
+1440,dark,edit,icon,24,6.292,3,0
+1440,dark,edit,placeholder,1,7.479,4.5,0
+1440,dark,edit,edge,1,4.702,3,0
+1440,dark,delete,text,6,11.730,4.5,0
+1440,dark,delete,icon,1,12.112,3,0
+1440,dark,delete,edge,1,4.116,3,0
+1440,dark,plan-default,text,43,7.479,4.5,0
+1440,dark,plan-default,icon,30,9.442,3,0
+1440,dark,plan-default,bar,1,7.944,3,0
+1440,dark,plan-default,edge,1,4.702,3,0
+1440,dark,Edit goal,text,9,7.792,4.5,0
+1440,dark,Edit goal,icon,1,12.112,3,0
+1440,dark,Edit goal,placeholder,2,7.479,4.5,0
+1440,dark,Edit goal,edge,3,4.116,3,0
+1440,dark,Add to savings,text,7,11.730,4.5,0
+1440,dark,Add to savings,icon,1,12.112,3,0
+1440,dark,Add to savings,placeholder,1,7.479,4.5,0
+1440,dark,Add to savings,edge,1,4.116,3,0
+1440,dark,Use savings,text,6,11.730,4.5,0
+1440,dark,Use savings,icon,1,12.112,3,0
+1440,dark,Use savings,placeholder,1,7.479,4.5,0
+1440,dark,Use savings,edge,1,4.116,3,0
+1440,dark,insights-default,text,48,7.479,4.5,0
+1440,dark,insights-default,icon,14,9.442,3,0
+1440,dark,insights-default,bar,7,6.687,3,0
+1440,dark,settings-default,text,42,8.539,4.5,0
+1440,dark,settings-default,icon,8,11.730,3,0
+1440,dark,settings-default,edge,8,5.368,3,0
+1440,dark,grow-default,text,46,7.479,4.5,0
+1440,dark,grow-default,icon,22,9.442,3,0
+1440,dark,grow-default,plot,2,9.149,3,0
+1440,dark,grow-default,edge,7,4.702,3,0
+1440,dark,growth-loss,text,46,7.479,4.5,0
+1440,dark,growth-loss,icon,22,9.442,3,0
+1440,dark,growth-loss,plot,2,9.149,3,0
+1440,dark,growth-loss,edge,7,4.702,3,0
+1440,dark,Start earlier,text,21,6.548,4.5,0
+1440,dark,Start earlier,icon,1,12.112,3,0
+1440,dark,Start earlier,edge,5,4.116,3,0
+1440,dark,What if it loses value?,text,10,12.112,4.5,0
+1440,dark,What if it loses value?,icon,1,12.112,3,0
+1440,dark,What if it loses value?,edge,1,4.116,3,0
+1440,dark,Ways to save and invest,text,12,12.112,4.5,0
+1440,dark,Ways to save and invest,icon,1,12.112,3,0
+1440,dark,Prices rise over time,text,11,12.112,4.5,0
+1440,dark,Prices rise over time,icon,1,12.112,3,0
+1440,dark,Prices rise over time,edge,3,4.116,3,0
+1440,dark,Prices rise over time,bar,2,7.944,3,0
+1440,dark,Spread your money,text,9,6.548,4.5,0
+1440,dark,Spread your money,icon,1,12.112,3,0
+1440,dark,Spread your money,edge,2,4.116,3,0
+1440,dark,Spread your money,allocation,2,8.010,3,0
+1440,dark,Spot a scam,text,12,12.112,4.5,0
+1440,dark,Spot a scam,icon,1,12.112,3,0
+1440,dark,Spot a scam,edge,2,4.116,3,0
+1440,dark,sandbox,text,20,11.638,4.5,0
+1440,dark,sandbox,icon,1,12.112,3,0
+1440,dark,sandbox,edge,4,4.116,3,0
+1440,dark,sandbox,allocation,2,8.010,3,0
+1440,dark,forecast-default,text,27,8.539,4.5,0
+1440,dark,forecast-default,icon,8,11.730,3,0
+1440,dark,forecast-default,plot,1,7.944,3,0
+1440,dark,forecast-default,edge,1,4.702,3,0
+1440,dark,assumptions,text,8,11.730,4.5,0
+1440,dark,assumptions,icon,1,12.112,3,0
+1440,dark,assumptions,placeholder,1,7.479,4.5,0
+1440,dark,assumptions,edge,2,4.116,3,0
+1440,dark,daily,text,88,6.548,4.5,0
+1440,dark,daily,icon,1,12.112,3,0
+1440,dark,what-if-default,text,24,7.479,4.5,0
+1440,dark,what-if-default,icon,8,11.730,3,0
+1440,dark,what-if-default,edge,3,4.702,3,0
+1440,dark,what-if-default,bar,1,9.442,3,0
+1440,dark,quick-add-default,text,27,6.548,4.5,0
+1440,dark,quick-add-default,icon,7,8.267,3,0
+1440,dark,quick-add-default,placeholder,3,7.479,4.5,0
+1440,dark,quick-add-default,edge,12,4.116,3,0
+1440,dark,quick-add-food,text,27,6.548,4.5,0
+1440,dark,quick-add-food,icon,7,8.267,3,0
+1440,dark,quick-add-food,placeholder,3,7.479,4.5,0
+1440,dark,quick-add-food,edge,12,4.116,3,0
+1440,dark,picker,text,4,11.730,4.5,0
+1440,dark,picker,icon,2,11.730,3,0
+1440,dark,repeat,text,29,6.548,4.5,0
+1440,dark,repeat,icon,7,8.267,3,0
+1440,dark,repeat,placeholder,3,7.479,4.5,0
+1440,dark,repeat,edge,12,4.116,3,0
+1440,dark,notes,text,27,6.548,4.5,0
+1440,dark,notes,icon,7,8.267,3,0
+1440,dark,notes,placeholder,3,7.479,4.5,0
+1440,dark,notes,edge,12,4.116,3,0
+1440,dark,invalid,text,28,6.548,4.5,0
+1440,dark,invalid,icon,7,8.267,3,0
+1440,dark,invalid,placeholder,3,7.479,4.5,0
+1440,dark,invalid,edge,12,4.116,3,0
+1440,dark,discard,text,4,7.792,4.5,0
+1440,dark,discard,icon,1,12.112,3,0
+1440,dark,discard,edge,1,4.116,3,0
+1440,dark,buy-default,text,21,7.479,4.5,0
+1440,dark,buy-default,icon,9,11.730,3,0
+1440,dark,buy-default,placeholder,1,7.479,4.5,0
+1440,dark,buy-default,edge,2,4.702,3,0
+1440,dark,buy-price-100,text,43,6.292,4.5,0
+1440,dark,buy-price-100,icon,11,7.476,3,0
+1440,dark,buy-price-100,placeholder,1,7.479,4.5,0
+1440,dark,buy-price-100,edge,5,4.702,3,0
+1440,dark,buy-price-100,bar,2,9.404,3,0
+1440,dark,buy-price-250,text,46,6.292,4.5,0
+1440,dark,buy-price-250,icon,11,7.922,3,0
+1440,dark,buy-price-250,placeholder,1,7.479,4.5,0
+1440,dark,buy-price-250,edge,6,4.702,3,0
+1440,dark,buy-price-250,bar,2,9.404,3,0
+1440,dark,buy-price-400,text,49,6.292,4.5,0
+1440,dark,buy-price-400,icon,11,7.922,3,0
+1440,dark,buy-price-400,placeholder,1,7.479,4.5,0
+1440,dark,buy-price-400,edge,6,4.702,3,0
+1440,dark,buy-price-400,bar,2,9.404,3,0
+1440,dark,purchase-details,text,22,6.548,4.5,0
+1440,dark,purchase-details,icon,1,12.112,3,0
+1440,dark,save-later,text,9,6.548,4.5,0
+1440,dark,save-later,icon,1,12.112,3,0
+1440,dark,save-later,edge,4,4.116,3,0
+1440,dark,release,text,9,11.730,4.5,0
+1440,dark,release,icon,1,12.112,3,0
+1440,dark,release,edge,1,4.116,3,0
+1440,dark,buy-price-1000,text,50,6.292,4.5,0
+1440,dark,buy-price-1000,icon,11,7.479,3,0
+1440,dark,buy-price-1000,placeholder,1,7.479,4.5,0
+1440,dark,buy-price-1000,edge,5,4.702,3,0
+1440,dark,buy-price-1000,bar,2,9.404,3,0
+1440,dark,progress-default,text,48,7.479,4.5,0
+1440,dark,progress-default,icon,8,11.730,3,0
+1440,dark,progress-default,bar,1,5.138,3,0
+1440,dark,progress-default,edge,5,5.368,3,0
+1440,dark,learning,text,48,7.479,4.5,0
+1440,dark,learning,icon,8,11.730,3,0
+1440,dark,learning,bar,1,5.138,3,0
+1440,dark,learning,edge,5,5.368,3,0
+1440,dark,goals-default,text,37,8.539,4.5,0
+1440,dark,goals-default,icon,8,11.730,3,0
+1440,dark,goals-default,edge,6,3.956,3,0
+1440,dark,wallets-default,text,32,8.539,4.5,0
+1440,dark,wallets-default,icon,8,11.730,3,0
+1440,dark,wallets-default,edge,4,4.702,3,0
+1440,dark,debts-default,text,28,8.539,4.5,0
+1440,dark,debts-default,icon,8,11.730,3,0
+1440,dark,debts-default,edge,2,4.702,3,0
+1440,dark,review-repayment,text,6,11.730,4.5,0
+1440,dark,review-repayment,icon,1,12.112,3,0
+1440,dark,review-repayment,edge,1,4.116,3,0
+1440,dark,regular-default,text,27,7.488,4.5,0
+1440,dark,regular-default,icon,8,11.730,3,0
+1440,dark,regular-default,edge,1,3.956,3,0
+1440,dark,limits-default,text,28,8.539,4.5,0
+1440,dark,limits-default,icon,8,11.730,3,0
+1440,dark,limits-default,edge,3,5.368,3,0
+1440,dark,wishlist-default,text,17,8.539,4.5,0
+1440,dark,wishlist-default,icon,8,11.730,3,0
+1440,dark,wishlist-default,edge,1,5.368,3,0
+1440,dark,spending-default,text,29,7.479,4.5,0
+1440,dark,spending-default,icon,9,9.442,3,0
+1440,dark,spending-default,bar,4,6.687,3,0
+1440,dark,costs,text,22,6.548,4.5,0
+1440,dark,costs,icon,1,12.112,3,0
+1440,dark,costs,placeholder,2,7.479,4.5,0
+1440,dark,costs,edge,7,4.116,3,0
+1440,dark,feasibility-default,text,21,8.539,4.5,0
+1440,dark,feasibility-default,icon,10,9.442,3,0
+1440,dark,feasibility-default,edge,1,4.702,3,0
+1440,dark,breakdown-default,text,29,7.479,4.5,0
+1440,dark,breakdown-default,icon,8,11.730,3,0
+1440,dark,breakdown-default,plot,4,7.948,3,0
+1440,dark,observations-default,text,22,7.479,4.5,0
+1440,dark,observations-default,icon,8,11.730,3,0
+1440,dark,saved,text,66,7.479,4.5,0
+1440,dark,saved,icon,20,8.539,3,0
+1440,dark,saved,bar,1,7.944,3,0
+1440,dark,saved,edge,1,4.702,3,0
+1440,dark,saved,plot,4,9.074,3,0
+1440,dark,progress-earned,text,50,6.292,4.5,0
+1440,dark,progress-earned,icon,8,11.730,3,0
+1440,dark,progress-earned,bar,1,5.138,3,0
+1440,dark,progress-earned,edge,5,5.368,3,0

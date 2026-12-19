@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MoneyWise M8.3 — Before &amp; After Gallery</title>
+  <style>
+    :root { color-scheme: dark light; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; padding: 2rem clamp(1rem, 4vw, 3rem); background: #111512; color: #F2F4F0; }
+    header { max-width: 1280px; margin: 0 auto 2rem; border-bottom: 1px solid #2F3831; padding-bottom: 1.25rem; }
+    h1 { margin: 0 0 .4rem; font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: -.03em; }
+    h1 span { color: #D4F478; }
+    p { color: #A6B0A7; margin: 0; line-height: 1.5; }
+    section { max-width: 1280px; margin: 0 auto 2.5rem; }
+    h2 { font-size: 1.2rem; margin: 0 0 1rem; color: #D4F478; }
+    .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 2rem; background: #1B201C; border: 1px solid #2F3831; border-radius: 16px; padding: 1rem; }
+    .pair-title { grid-column: 1 / -1; font-weight: 650; font-size: 1rem; margin: 0 0 .25rem; }
+    figure { margin: 0; display: grid; gap: .45rem; }
+    figcaption { font-size: .8rem; color: #A6B0A7; font-weight: 600; }
+    img, video { width: 100%; border-radius: 10px; border: 1px solid #2F3831; background: #141915; }
+    .trio { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+    .card { background: #1B201C; border: 1px solid #2F3831; border-radius: 16px; padding: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MoneyWise <span>M8.3</span> — Before &amp; After Gallery</h1>
+    <p>Baseline checkpoint <code>83cb262</code> (M8.2) compared directly against M8.3 "Quiet Craft, Living Numbers". All data is fictional demo data. Zero external runtime assets.</p>
+  </header>
+
+  <section>
+    <h2>Representative Motion Recordings</h2>
+    <div class="trio">
+      <div class="card"><figure><figcaption>Theme Switch &amp; Interactive Spending Donut</figcaption><video controls loop muted playsinline src="./motion-theme-and-donut.webm"></video></figure></div>
+      <div class="card"><figure><figcaption>Before You Buy Impact Bar (₹50 → ₹250 → ₹500)</figcaption><video controls loop muted playsinline src="./motion-buy-impact.webm"></video></figure></div>
+      <div class="card"><figure><figcaption>Grow Curve Switch &amp; Balance Scale Playground</figcaption><video controls loop muted playsinline src="./motion-grow-playground.webm"></video></figure></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>New Interactive Educational Playgrounds (M8.3)</h2>
+    <div class="trio">
+      <div class="card"><figure><figcaption>Prices Rise Over Time — Purchasing-Power Bars (61% in 10 yrs at 5%)</figcaption><img src="./after-lesson-inflation.png" alt="Inflation purchasing power bars" /></figure></div>
+      <div class="card"><figure><figcaption>Spread Your Money — Reactive Two-Asset Balance Scale</figcaption><img src="./after-lesson-scale.png" alt="Diversification balance scale diagram" /></figure></div>
+      <div class="card"><figure><figcaption>Spot a Scam — Numbered Red-Flag Scenario Cards</figcaption><img src="./after-lesson-scam.png" alt="Scam red flag scenario cards" /></figure></div>
+    </div>
+  </section>
+
+  <section id="pairs">
+    <h2>Side-by-Side Before (M8.2 · 83cb262) vs After (M8.3)</h2>
+  </section>
+
+  <script>
+    const items = [
+      ['Home — 1440px Dark', 'home-1440-dark'],
+      ['Home — 390px Light', 'home-390-light'],
+      ['Home — 390px Dark', 'home-390-dark'],
+      ['Home — 768px Light', 'home-768-light'],
+      ['Home Empty — 320px Light', 'home-empty-320-light'],
+      ['Quick Add — 390px Dark', 'quickadd-390-dark'],
+      ['Before You Buy — 390px Light', 'buy-390-light'],
+      ['Plan — 390px Light', 'plan-390-light'],
+      ['Review — 390px Light', 'review-390-light'],
+      ['Grow — 390px Dark', 'grow-390-dark'],
+      ['Goals — 390px Light', 'goals-390-light'],
+      ['My Progress — 390px Dark', 'progress-390-dark'],
+      ['History — 390px Light', 'activity-390-light'],
+      ['Settings — 390px Light', 'settings-390-light'],
+    ];
+    const root = document.getElementById('pairs');
+    for (const [title, slug] of items) {
+      const div = document.createElement('div');
+      div.className = 'pair';
+      div.innerHTML = `<div class="pair-title">${title}</div>
+        <figure><figcaption>Before (M8.2)</figcaption><img loading="lazy" src="./before-${slug}.png" alt="Before ${title}" /></figure>
+        <figure><figcaption>After (M8.3)</figcaption><img loading="lazy" src="./after-${slug}.png" alt="After ${title}" /></figure>`;
+      root.appendChild(div);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoneyWise · M7.1 visual evidence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef0e9;color:#19231b;font:16px/1.5 system-ui}
+header{padding:22px 4vw;background:#17201a;color:white}h1{font-size:1.35rem;margin:0}strong{color:#d5ed85}p{margin:.4em 0}
+form,main{display:flex;flex-wrap:wrap;gap:18px;padding:18px 4vw;justify-content:center}
+label{display:grid;gap:4px;font-size:.85rem;font-weight:600;max-width:100%}
+select{min-height:42px;max-width:100%;border:1px solid #596b5e;background:white;padding:6px;border-radius:7px;font:1rem system-ui}
+main{padding-top:0}figure{margin:0;width:min(calc(50% - 9px),var(--width))}
+figcaption{padding:8px 0;font-weight:650}img{width:100%;display:block;box-shadow:0 2px 12px #17201a1c}
+:focus-visible{outline:3px solid #244cbc;outline-offset:3px}
+@media(max-width:720px){figure{width:min(100%,var(--width))}form{gap:8px}}
+</style>
+<header><h1><strong>MoneyWise</strong> / M7.1 final polish</h1>
+<p>Production views with fictional data · 13 December 2026 · Open an image for its original size.</p></header>
+<form>
+<label>Screen or action<select id="screen"></select></label>
+<label>Viewport<select id="width"><option value="390">390 × 844</option><option value="1440">1440 × 900</option></select></label>
+<label>Theme<select id="theme"><option value="light">Light</option><option value="dark">Dark</option></select></label>
+<label>Extent<select id="extent"><option value="view">First view</option><option value="full">Full page</option></select></label>
+</form>
+<main>
+<figure><figcaption>Before · 52942a5</figcaption><a><img alt="Before"></a></figure>
+<figure><figcaption>After · Student polish</figcaption><a><img alt="After"></a></figure>
+</main>
+<script>
+const labels={
+ 'money':'My money breakdown','home-default':'Home','quick-add-default':'Quick Add','quick-add-food':'Quick Add · ₹30 Food',
+ 'buy-default':'Before you buy','buy-price-100':'₹100 · Affordable','buy-price-250':'₹250 · Upcoming costs','buy-price-400':'₹400 · Use savings',
+ 'buy-price-1000':'₹1,000 · Shortfall','grow-default':'Grow','growth-loss':'Grow · Loss','sandbox':'Practice investing',
+ 'progress-default':'My progress','progress-earned':'My progress · First record','activity-default':'History','insights-default':'Review',
+ 'plan-default':'Plan','limits-default':'Spending limits','regular-default':'Regular payments & income','wallets-default':'Wallets',
+ 'debts-default':'Borrowing & lending','review-repayment':'Review repayment','settings-default':'Settings'
+}
+const [state,size,theme,extent]=document.querySelectorAll('select')
+for(const [id,label] of Object.entries(labels))state.add(new Option(label,id))
+function update(){
+ const k=state.value, w=size.value, t=theme.value
+ const base=k+'-'+w+'-'+t+'-'
+ const full=['home-default','activity-default','wallets-default','regular-default','debts-default','grow-default','settings-default','buy-price-250','progress-earned'].includes(k) ||
+  w==='390'&&['plan-default','limits-default','progress-default','insights-default'].includes(k)
+ extent.options[1].disabled=!full
+ extent.options[0].disabled=k==='progress-earned'
+ if(!full)extent.value='view'
+ if(k==='progress-earned')extent.value='full'
+ document.documentElement.style.setProperty('--width',w+'px')
+ const extra=['quick-add-food','sandbox','progress-earned'].includes(k)
+ const oldFits=k==='progress-default'||k==='wallets-default'&&w==='1440'
+ const paths=[(extra?'before/':'../m71/after/')+base+(oldFits?'view':extent.value)+'.png','after/'+base+extent.value+'.png']
+ document.querySelectorAll('figure').forEach((f,i)=>{
+  const a=f.querySelector('a'), img=f.querySelector('img')
+  a.href=img.src=paths[i]
+  img.alt=(i?'After':'Before')+' · '+labels[k]+' · '+w+' · '+t
+ })
+}
+document.querySelector('form').onchange=update
+update()
+</script>
+</html>

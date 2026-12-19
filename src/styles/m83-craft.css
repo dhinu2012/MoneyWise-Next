@@ -1,0 +1,507 @@
+/* M8.3 — "Quiet Craft, Living Numbers" visual, interaction & motion polish.
+   Uses semantic tokens exclusively (zero hardcoded hex colors outside tokens.css). */
+
+/* --- Split-weight currency typography --- */
+.mw-amt {
+  font-variant-numeric: tabular-nums;
+}
+
+.mw-amt-sym {
+  font-weight: 550;
+  opacity: 0.78;
+  margin-right: 0.04em;
+}
+
+.mw-amt-dec {
+  font-size: 0.68em;
+  font-weight: 600;
+  opacity: 0.78;
+}
+
+/* --- Tactile hardware-inspired CTA depth --- */
+.primary, .lime, .buy-shortcut {
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--mw-ink) 22%, transparent), 0 1px 0 inset color-mix(in srgb, white 16%, transparent);
+  transition: transform var(--mw-motion-press) var(--mw-ease), box-shadow var(--mw-motion-press) var(--mw-ease), filter var(--mw-motion-fast) ease, background-color var(--mw-motion-fast) ease;
+}
+
+.primary:not(:disabled):active, .lime:not(:disabled):active, .buy-shortcut:active {
+  transform: translateY(1px) scale(0.985);
+  box-shadow: 0 0 0 transparent;
+}
+
+.quick-add {
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--mw-ink) 24%, transparent);
+  transition: transform var(--mw-motion-press) var(--mw-ease), filter var(--mw-motion-fast) ease, box-shadow var(--mw-motion-press) ease;
+}
+
+.quick-add:not(:disabled):active {
+  transform: translateY(1px) scale(0.97);
+  box-shadow: none;
+}
+
+/* Desktop fine-pointer subtle polish (never affects touch) */
+@media (hover: hover) and (pointer: fine) {
+  .panel, .explore-tile, .topic-tile, .next-step-card, .goal-row-card, .badges li {
+    transition: border-color var(--mw-motion-fast) ease, background-color var(--mw-motion-fast) ease, transform var(--mw-motion-press) var(--mw-ease), box-shadow var(--mw-motion-fast) ease;
+  }
+
+  .explore-tile:hover, .topic-tile:hover, .next-step-card:hover {
+    border-color: color-mix(in srgb, var(--mw-accent-stroke) 55%, var(--mw-border));
+    transform: translateY(-1px);
+  }
+
+  .badges li.earned:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px color-mix(in srgb, var(--mw-ink) 10%, transparent);
+  }
+
+  .buy-shortcut:hover {
+    transform: translateY(-1px);
+  }
+}
+
+/* --- Brand mark subtle geometric sheen --- */
+.brand-mark {
+  background: linear-gradient(145deg, var(--mw-accent), color-mix(in srgb, var(--mw-accent-stroke) 42%, var(--mw-accent)));
+  box-shadow: inset 0 1px 0 color-mix(in srgb, white 40%, transparent), 0 1px 3px color-mix(in srgb, var(--mw-ink) 14%, transparent);
+}
+
+/* --- Signature Midnight Hero card --- */
+.balance-card {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--mw-hero);
+  background-image: radial-gradient(110% 95% at 96% -8%, color-mix(in srgb, var(--mw-accent) 16%, transparent) 0%, transparent 56%);
+  border-color: color-mix(in srgb, var(--mw-accent) 18%, var(--mw-hero-border));
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, white 10%, transparent),
+    0 12px 32px color-mix(in srgb, var(--mw-ink) 16%, transparent);
+}
+
+:root[data-theme="dark"] .balance-card {
+  border-color: color-mix(in srgb, var(--mw-accent) 26%, var(--mw-hero-border));
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .balance-card, :root[data-theme="system"] .balance-card {
+    border-color: color-mix(in srgb, var(--mw-accent) 26%, var(--mw-hero-border));
+  }
+}
+
+.balance-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.empty-wallet-art {
+  width: 7.2rem;
+  height: auto;
+  margin: 0.1rem 0 0.25rem;
+}
+
+/* Live money allocation ribbon inside Midnight Hero */
+.hero-ribbon {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.3rem;
+}
+
+.hero-ribbon-track {
+  display: flex;
+  gap: 2px;
+  height: 0.46rem;
+  border-radius: var(--mw-radius-pill);
+  background: var(--mw-hero-track);
+  overflow: hidden;
+}
+
+.hero-ribbon-track span {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  transition: width var(--mw-motion-chart) cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-ribbon-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.9rem;
+  font-size: 0.78rem;
+  color: var(--mw-hero-muted);
+}
+
+.hero-ribbon-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.hero-ribbon-legend i {
+  display: inline-block;
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 50%;
+}
+
+/* --- Before You Buy signature card --- */
+.buy-shortcut:not(.buy-shortcut-subtle) {
+  background-color: var(--mw-accent);
+  background-image: linear-gradient(110deg, transparent 0%, color-mix(in srgb, var(--mw-accent-stroke) 22%, transparent) 100%);
+}
+
+.impact-bar-wrap {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--mw-border);
+}
+
+.impact-bar {
+  display: flex;
+  gap: 2px;
+  height: 0.78rem;
+  border-radius: var(--mw-radius-pill);
+  background: var(--mw-surface-subtle);
+  overflow: hidden;
+}
+
+.impact-bar span {
+  display: block;
+  height: 100%;
+  transition: width var(--mw-motion-chart) cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.impact-seg-left { background: var(--mw-success-fill); }
+.impact-seg-buy { background: var(--mw-ink); }
+.impact-seg-save { background: var(--mw-warning-fill); }
+.impact-seg-short { background: var(--mw-danger-fill); }
+
+.impact-bar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.95rem;
+  font-size: 0.78rem;
+  color: var(--mw-muted);
+}
+
+.impact-bar-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.impact-bar-legend i {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Polish standalone "Save for later" & Reflection controls below decision card */
+.buy > details,
+.buy > form,
+.buy > .wishlist-form {
+  margin-top: 0.65rem;
+  padding: 0.85rem 1.05rem;
+  border-radius: var(--mw-radius-lg);
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+}
+
+.buy > button {
+  margin-top: 0.65rem;
+}
+
+.buy > details summary {
+  padding-block: 0.25rem;
+}
+
+/* --- Interactive Spending Donut --- */
+.donut-svg circle {
+  cursor: pointer;
+  transition: stroke-width var(--mw-motion-select) cubic-bezier(0.22, 1, 0.36, 1), opacity var(--mw-motion-fast) ease;
+}
+
+.donut-svg circle.is-active {
+  stroke-width: 19;
+}
+
+.donut-svg circle.is-dim {
+  opacity: 0.36;
+}
+
+.legend li.is-interactive {
+  cursor: pointer;
+  border-radius: var(--mw-radius-sm);
+  padding-inline: 0.35rem;
+  margin-inline: -0.35rem;
+  transition: background-color var(--mw-motion-fast) ease, opacity var(--mw-motion-fast) ease;
+}
+
+.legend li.is-active {
+  background: var(--mw-surface-subtle);
+}
+
+.legend li.is-dim {
+  opacity: 0.52;
+}
+
+/* --- Bottom Sheet native grabber --- */
+.sheet-grabber {
+  width: 2.4rem;
+  height: 0.28rem;
+  border-radius: var(--mw-radius-pill);
+  background: var(--mw-border);
+  margin: 0.45rem auto 0;
+  flex: none;
+}
+
+@media (min-width: 600px) {
+  .sheet-grabber {
+    display: none;
+  }
+}
+
+/* --- Plan Explore Tiles with bespoke geometric motifs --- */
+.explore-tile {
+  position: relative;
+  overflow: hidden;
+  padding: 1.05rem;
+}
+
+.explore-tile > *:not(.explore-motif) {
+  position: relative;
+  z-index: 1;
+}
+
+.explore-motif {
+  position: absolute;
+  right: -0.35rem;
+  bottom: -0.3rem;
+  width: 5.5rem;
+  height: auto;
+  pointer-events: none;
+  opacity: 0.42;
+}
+
+.explore-tile.is-grow .explore-motif {
+  color: var(--mw-success-fill);
+}
+
+.explore-tile.is-wish .explore-motif {
+  color: var(--mw-danger-fill);
+}
+
+/* --- Review Week-over-Week Delta Pill --- */
+.week-delta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  width: fit-content;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--mw-radius-pill);
+  font-size: 0.8125rem;
+  font-weight: 650;
+}
+
+.week-delta-pill.is-less {
+  background: var(--mw-success-bg);
+  color: var(--mw-success);
+}
+
+.week-delta-pill.is-more {
+  background: var(--mw-warning-bg);
+  color: var(--mw-warning);
+}
+
+.week-delta-pill.is-same {
+  background: var(--mw-surface);
+  color: var(--mw-muted);
+}
+
+/* --- Grow Playground: semantic topic icon accents & compact mobile rhythm --- */
+.topic-icon.tone-1 { background: var(--mw-success-bg); color: var(--mw-success); }
+.topic-icon.tone-2 { background: var(--mw-danger-bg); color: var(--mw-danger); }
+.topic-icon.tone-3 { background: var(--mw-info-bg); color: var(--mw-info); }
+.topic-icon.tone-4 { background: var(--mw-warning-bg); color: var(--mw-warning); }
+
+.grow-chart-wrap svg.curve {
+  border-radius: var(--mw-radius-md);
+}
+
+/* --- Reactive educational diagrams (Lessons & Safety) --- */
+.scale-diagram {
+  width: 100%;
+  max-width: 18rem;
+  margin-inline: auto;
+  display: block;
+}
+
+.scale-beam {
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.power-bars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 0.75rem;
+  border-radius: var(--mw-radius-md);
+  background: var(--mw-surface-subtle);
+  text-align: center;
+}
+
+.power-col {
+  display: grid;
+  gap: 0.3rem;
+  justify-items: center;
+}
+
+.power-well {
+  width: 100%;
+  max-width: 6.5rem;
+  height: 7.5rem;
+  border-radius: var(--mw-radius-md);
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  padding: 0.25rem;
+}
+
+.power-fill {
+  width: 100%;
+  border-radius: calc(var(--mw-radius-md) - 0.2rem);
+  display: grid;
+  place-items: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: height 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.power-today {
+  background: var(--mw-accent);
+  color: var(--mw-on-accent);
+}
+
+.power-later {
+  background: var(--mw-warning-fill);
+  color: var(--mw-on-accent);
+}
+
+/* Scam Red-Flag visual cards */
+.scam-cards {
+  display: grid;
+  gap: 0.55rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.scam-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.65rem;
+  align-items: start;
+  padding: 0.75rem 0.85rem;
+  border-radius: var(--mw-radius-md);
+  background: var(--mw-danger-bg);
+  border: 1px solid color-mix(in srgb, var(--mw-danger-fill) 32%, transparent);
+}
+
+.scam-flag-num {
+  display: grid;
+  place-items: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  border-radius: 50%;
+  background: var(--mw-danger);
+  color: var(--mw-danger-bg);
+  font-size: 0.78rem;
+  font-weight: 700;
+  flex: none;
+  margin-top: 0.05rem;
+}
+
+.scam-card strong {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--mw-ink);
+}
+
+.scam-card > div > span {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--mw-muted);
+  margin-top: 0.1rem;
+}
+
+/* Ensure custom slider track is clearly visible on raised dark surfaces */
+.sheet .styled-range::-webkit-slider-runnable-track,
+.sheet .styled-range::-moz-range-track {
+  background: var(--mw-control);
+}
+
+/* --- My Progress collectible crest & badges --- */
+.level-card {
+  background-color: var(--mw-hero);
+  background-image: radial-gradient(100% 90% at 92% 0%, color-mix(in srgb, var(--mw-accent) 18%, transparent) 0%, transparent 60%);
+  border: 1px solid color-mix(in srgb, var(--mw-accent) 22%, var(--mw-hero-border));
+  box-shadow: inset 0 1px 0 color-mix(in srgb, white 8%, transparent);
+}
+
+.badges li {
+  position: relative;
+  overflow: hidden;
+}
+
+.badges li.earned::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: linear-gradient(90deg, var(--mw-accent), var(--mw-success-fill));
+}
+
+.badges li.earned svg {
+  filter: drop-shadow(0 3px 6px color-mix(in srgb, var(--mw-accent-stroke) 32%, transparent));
+}
+
+/* --- Settings Appearance icon cue --- */
+.appearance-option span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* --- Goal emblem completion pulse (reduced-motion safe) --- */
+@media (prefers-reduced-motion: no-preference) {
+  .goal-emblem.is-complete {
+    animation: mw-complete-settle 480ms cubic-bezier(0.22, 1, 0.36, 1) 1;
+  }
+  @keyframes mw-complete-settle {
+    0% { transform: scale(0.94); }
+    55% { transform: scale(1.04); }
+    100% { transform: scale(1); }
+  }
+}
+
+/* --- History date header pill rhythm --- */
+.day h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.day-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--mw-radius-pill);
+  background: var(--mw-accent-soft);
+  color: var(--mw-accent-ink);
+  font-size: 0.75rem;
+  font-weight: 650;
+}

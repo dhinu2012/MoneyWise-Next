@@ -1,0 +1,65 @@
+import { test, expect, type Page } from '@playwright/test'
+import { button, field, link, raw } from './journey'
+
+test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, timezoneId: 'Asia/Kolkata', reducedMotion: 'reduce' })
+
+async function enter(page: Page, digits: string[], category: string, save: string, received = false) {
+  await button(page, 'Quick Add').tap()
+  if (received) await button(page, 'Received').tap()
+  for (const digit of digits) await button(page, digit).tap()
+  await button(page, category).tap()
+  await button(page, save).tap()
+  await expect(page.locator('dialog[open]')).toHaveCount(0)
+}
+
+test('touch saves work on HTTP origins without randomUUID', async ({ page, baseURL }) => {
+  test.skip(Boolean(process.env.MONEYWISE_PREVIEW_URL), 'Local origin needed for HTTP regression')
+  await page.route('http://moneywise-lan.test/**', async route => {
+    const path = new URL(route.request().url()).pathname
+    await route.fulfill({ response: await route.fetch({ url: new URL(path, baseURL).href }) })
+  })
+  await page.goto('http://moneywise-lan.test/')
+  expect(await page.evaluate(() => [isSecureContext, typeof crypto.randomUUID])).toEqual([false, 'undefined'])
+  await enter(page, ['1','0','0'], 'Pocket money', 'Save ₹100', true)
+  await page.reload()
+  expect(JSON.parse((await raw(page, 'normal'))!).transactions[0].amountPaise).toBe(10000)
+})
+
+test('mobile touch money and goal lifecycle persists across reopened tabs', async ({ page, context }) => {
+  await page.goto('/')
+  await enter(page, ['1','0','0'], 'Pocket money', 'Save ₹100', true)
+  await enter(page, ['3','0','Decimal point','5'], 'Food', 'Save ₹30.5')
+  await expect(page.locator('.hero-money')).toHaveText('₹69.5')
+  await link(page, 'History').tap()
+  await page.locator('.entries button').filter({ hasText: 'Food' }).tap()
+  await field(page, 'Amount (₹)').fill('25')
+  await button(page, 'Save changes').tap()
+  await expect(page.locator('.entries button').filter({ hasText: 'Food' })).toContainText('₹25')
+  await page.locator('.entries button').filter({ hasText: 'Food' }).tap()
+  await button(page, 'Delete entry').tap()
+  await button(page, 'Confirm delete').tap()
+  await expect(page.locator('.entries button')).toHaveCount(1)
+  await link(page, 'Plan').tap()
+  await button(page, 'Set a goal').tap()
+  await field(page, 'Goal name (optional)').fill('School books')
+  await field(page, 'Target amount (₹)').fill('40')
+  await field(page, 'Deadline').fill('2030-01-02')
+  await button(page, 'Create goal').tap()
+  await button(page, 'Add to savings').tap()
+  await field(page, 'Amount (₹)').fill('40')
+  await page.locator('dialog').getByRole('button', {name:'Add to savings', exact:true}).tap()
+  await button(page, 'Continue').tap()
+  await link(page, 'Complete in My goals').tap()
+  await button(page, 'Complete goal').tap()
+  await button(page, 'Confirm').tap()
+  await expect(page.locator('.completed')).toContainText('₹40 still protected')
+  await page.reload()
+  await expect(page.locator('.completed')).toContainText('₹40 still protected')
+  await page.close()
+  const reopened = await context.newPage()
+  await reopened.goto('/')
+  await expect(reopened.locator('.hero-money')).toHaveText('₹60')
+  const workspace = JSON.parse((await raw(reopened, 'normal'))!)
+  expect(workspace.transactions).toHaveLength(1)
+  expect(workspace.completedGoals[0]).toMatchObject({title:'School books', savedAtCompletion:4000, reservedPaise:4000})
+})

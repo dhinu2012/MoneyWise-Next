@@ -1,0 +1,520 @@
+/* M8.2 Phases 5–8 visual refinements for Plan, Spending plan, Review, Grow, Forecast, History, Goals & Progress. */
+
+/* --- Empty Home Skip target --- */
+.hero-skip {
+  min-width: var(--mw-touch);
+  padding-inline: .65rem;
+}
+
+.story a.back-link {
+  text-decoration: none;
+  padding-block: 0;
+}
+
+.seg-btn {
+  padding: .35rem .5rem;
+  line-height: 1.2;
+}
+
+/* --- Shared stacked proportional bar --- */
+.stacked-bar {
+  display: flex;
+  gap: 2px;
+  height: .7rem;
+  border-radius: var(--mw-radius-pill);
+  overflow: hidden;
+  background: var(--mw-surface-subtle);
+}
+
+.stacked-bar span {
+  display: block;
+  height: 100%;
+  transition: width var(--mw-motion-chart) var(--mw-ease);
+}
+
+.legend-dot {
+  display: inline-block;
+  width: .58rem;
+  height: .58rem;
+  border-radius: 50%;
+  flex: none;
+}
+
+/* --- Phase 5: Plan intent layout --- */
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+}
+
+.explore-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .28rem;
+  padding: 1rem;
+  border-radius: var(--mw-radius-lg);
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+  color: var(--mw-ink);
+  transition: background-color var(--mw-motion-fast) ease, transform var(--mw-motion-press) ease;
+  min-height: 104px;
+}
+
+.explore-tile:hover {
+  background: var(--mw-surface-subtle);
+}
+
+.explore-tile:active {
+  transform: scale(.985);
+}
+
+.explore-tile strong {
+  font-size: 1rem;
+  font-weight: 650;
+  margin-top: .25rem;
+}
+
+.explore-tile small {
+  color: var(--mw-muted);
+  font-size: .8125rem;
+}
+
+.explore-icon {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--mw-radius-md);
+}
+
+.explore-icon.is-grow {
+  background: var(--mw-success-bg);
+  color: var(--mw-success);
+}
+
+.explore-icon.is-wish {
+  background: var(--mw-danger-bg);
+  color: var(--mw-danger);
+}
+
+.dir-head {
+  padding-bottom: .5rem;
+}
+
+.dir-head h2 {
+  padding-bottom: 0;
+}
+
+.dir-head .available {
+  padding-bottom: 0;
+  font-size: .875rem;
+  color: var(--mw-success);
+}
+
+.directory-quiet {
+  background: var(--mw-surface);
+}
+
+/* --- Phase 5: Spending plan --- */
+.planner-hero {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  padding-bottom: .25rem;
+}
+
+.planner-daily {
+  margin-top: .3rem;
+  font-size: 1rem;
+  color: var(--mw-muted);
+}
+
+.planner-daily strong {
+  color: var(--mw-ink);
+  font-size: 1.2rem;
+}
+
+.split-legend {
+  display: grid;
+  gap: .5rem;
+  margin-top: .5rem;
+}
+
+.split-legend .line {
+  font-size: .9375rem;
+}
+
+.split-total {
+  border-top: 1px solid var(--mw-border);
+  padding-top: .65rem;
+  margin-top: .15rem;
+}
+
+/* --- Phase 6: Review spending story --- */
+.weekly-head {
+  display: grid;
+  gap: .25rem;
+}
+
+.weekly-hero {
+  font-size: clamp(1.55rem, 4vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -.04em;
+  line-height: 1.15;
+}
+
+.week-compare {
+  display: grid;
+  gap: .6rem;
+  padding: .9rem;
+  border-radius: var(--mw-radius-md);
+  background: var(--mw-surface-subtle);
+}
+
+.week-compare .track {
+  background: var(--mw-surface);
+  height: .55rem;
+}
+
+.weekly-cats {
+  display: grid;
+  gap: .25rem;
+}
+
+.need-want-box {
+  display: grid;
+  gap: .6rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--mw-border);
+}
+
+.split-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.15rem;
+  font-size: .875rem;
+}
+
+.facts.split-inline div,
+.split-inline-item {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+}
+
+.split-inline-item dt {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  color: var(--mw-muted);
+}
+
+.split-inline-item dd {
+  font-weight: 650;
+  color: var(--mw-ink);
+}
+
+.next-step-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .95rem 1.1rem;
+  border-radius: var(--mw-radius-lg);
+  background: var(--mw-accent-soft);
+  color: var(--mw-accent-ink);
+  min-height: 58px;
+  transition: transform var(--mw-motion-press) ease;
+}
+
+.next-step-card:active {
+  transform: scale(.985);
+}
+
+.next-step-card strong {
+  display: block;
+  font-size: .95rem;
+  font-weight: 650;
+}
+
+.next-step-eyebrow {
+  display: block;
+  font-size: .75rem;
+  opacity: .82;
+  font-weight: 600;
+}
+
+.budget-row {
+  display: grid;
+  gap: .35rem;
+  padding-block: .65rem;
+  border-bottom: 1px solid var(--mw-border);
+}
+
+.budget-row .track {
+  margin-top: 0;
+  height: .55rem;
+}
+
+.budget-state {
+  font-size: .8125rem;
+  font-weight: 600;
+  color: var(--mw-muted);
+}
+
+/* --- Phase 7: Grow & Forecast --- */
+.grow-chart-wrap {
+  display: grid;
+  gap: .3rem;
+}
+
+.chart-axis-top,
+.chart-axis-bottom,
+.forecast-axis {
+  font-size: .8125rem;
+  color: var(--mw-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.projection-loss {
+  background: var(--mw-danger-bg);
+}
+
+.proj-metrics {
+  display: grid;
+  gap: .35rem;
+  padding-top: .45rem;
+  border-top: 1px solid var(--mw-border);
+}
+
+.risk-note {
+  font-size: .8125rem;
+  font-weight: 600;
+  color: var(--mw-warning);
+  padding-top: .25rem;
+}
+
+.tone-danger { color: var(--mw-danger); }
+.tone-success { color: var(--mw-success); }
+.tone-warning { color: var(--mw-warning); }
+
+.chart-key .key-loss::before {
+  border-top-color: var(--mw-danger-fill);
+}
+
+.styled-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 44px;
+  background: transparent;
+  padding: 0;
+  border: 0;
+}
+
+.styled-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: var(--mw-radius-pill);
+  background: var(--mw-surface-subtle);
+}
+
+.styled-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--mw-primary);
+  border: 3px solid var(--mw-surface);
+  box-shadow: 0 1px 4px rgb(0 0 0 / .24);
+  margin-top: -8px;
+}
+
+.styled-range::-moz-range-track {
+  height: 6px;
+  border-radius: var(--mw-radius-pill);
+  background: var(--mw-surface-subtle);
+}
+
+.styled-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--mw-primary);
+  border: 3px solid var(--mw-surface);
+}
+
+.growth .choices button {
+  border: 0;
+  background: var(--mw-surface-subtle);
+  color: var(--mw-ink);
+  box-shadow: none;
+}
+
+.growth .choices button.scenario-loss[aria-pressed="true"] {
+  background: var(--mw-danger-bg);
+  color: var(--mw-danger);
+  box-shadow: inset 0 0 0 1.5px var(--mw-danger-fill);
+}
+
+.growth .choices button.scenario-flat[aria-pressed="true"] {
+  background: var(--mw-primary);
+  color: var(--mw-on-primary);
+}
+
+.growth .choices button.scenario-gain[aria-pressed="true"] {
+  background: var(--mw-accent);
+  color: var(--mw-on-accent);
+  box-shadow: inset 0 0 0 1.5px var(--mw-accent-stroke);
+}
+
+.grow-topics-wrap {
+  border-top: 0;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65rem;
+}
+
+.topic-tile {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .6rem;
+  text-align: left;
+  padding: .8rem;
+  min-height: 64px;
+  border-radius: var(--mw-radius-md);
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+  color: var(--mw-ink);
+  transition: background-color var(--mw-motion-fast) ease, transform var(--mw-motion-press) ease;
+}
+
+.topic-tile:hover {
+  background: var(--mw-surface-subtle);
+}
+
+.topic-tile:active {
+  transform: scale(.985);
+}
+
+.topic-icon {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--mw-radius-sm);
+  background: var(--mw-surface-subtle);
+  color: var(--mw-success);
+}
+
+.topic-copy {
+  display: grid;
+  gap: .1rem;
+  min-width: 0;
+}
+
+.topic-copy strong {
+  font-size: .875rem;
+  line-height: 1.25;
+}
+
+.topic-copy small {
+  font-size: .78rem;
+  color: var(--mw-muted);
+}
+
+.topic-arrow {
+  color: var(--mw-muted);
+}
+
+@media (max-width: 480px) {
+  .topic-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* --- Phase 8: History movements --- */
+.day .movement-row {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  background: transparent;
+  padding: .75rem 0;
+  margin-block: 0;
+  border-radius: var(--mw-radius-sm);
+  border-top: 1px solid var(--mw-border);
+  border-bottom: 0;
+}
+
+.day .movement-row:hover {
+  background: var(--mw-surface-subtle);
+}
+
+.movement-icon {
+  background: var(--mw-info-bg);
+  color: var(--mw-info);
+  width: 2.25rem;
+  height: 2.25rem;
+}
+
+.movement-text {
+  flex: 1;
+  min-width: 0;
+  font-size: .9375rem;
+  font-weight: 500;
+}
+
+.movement-chevron {
+  color: var(--mw-muted);
+}
+
+/* --- Phase 8: My goals --- */
+.goal-row-card .goal-emblem {
+  width: 3.6rem;
+}
+
+.goal-row-head {
+  gap: .75rem;
+}
+
+.goal-row-card .track {
+  margin-top: 0;
+  background: var(--mw-surface);
+  height: .6rem;
+}
+
+/* --- Phase 8: My progress --- */
+.progress-back {
+  margin-bottom: .25rem;
+}
+
+.badges li {
+  border: 1px solid var(--mw-border);
+  background: var(--mw-surface);
+  border-radius: var(--mw-radius-lg);
+  padding: 1rem .6rem;
+}
+
+.badges li.locked {
+  background: var(--mw-surface-subtle);
+  border-color: transparent;
+  --medal: var(--mw-surface);
+}
+
+.badges li.earned {
+  border-color: var(--mw-accent-stroke);
+  background: var(--mw-surface);
+  --medal: var(--mw-accent);
+}
+
+.badge-state.is-earned {
+  color: var(--mw-success);
+  font-weight: 650;
+}

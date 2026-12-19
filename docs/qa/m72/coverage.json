@@ -1,0 +1,50 @@
+{
+  "instrumented": {
+    "lines": {
+      "total": 858,
+      "covered": 832,
+      "skipped": 0,
+      "pct": 96.96
+    },
+    "branches": {
+      "total": 913,
+      "covered": 845,
+      "skipped": 0,
+      "pct": 92.55
+    },
+    "functions": {
+      "total": 277,
+      "covered": 266,
+      "skipped": 0,
+      "pct": 96.02
+    },
+    "statements": {
+      "total": 1119,
+      "covered": 1063,
+      "skipped": 0,
+      "pct": 94.99
+    }
+  },
+  "domain": {
+    "lines": {
+      "covered": 394,
+      "total": 394,
+      "pct": 100.0
+    },
+    "branches": {
+      "covered": 340,
+      "total": 346,
+      "pct": 98.27
+    },
+    "functions": {
+      "covered": 119,
+      "total": 121,
+      "pct": 98.35
+    },
+    "statements": {
+      "covered": 490,
+      "total": 495,
+      "pct": 98.99
+    }
+  }
+}

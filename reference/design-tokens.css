@@ -1,0 +1,56 @@
+/* MoneyWise Design System v1.0 — framework-neutral tokens, not an app.
+   System is default; set html[data-theme="light"|"dark"|"system"] explicitly.
+   No remote fonts or assets. Application handles persisted preference. */
+:root {
+  color-scheme: light;
+  --mw-canvas: #F5F5F0; --mw-surface: #FFFFFF; --mw-surface-raised: #FFFFFF; --mw-surface-subtle: #ECEFE7;
+  --mw-ink: #202822; --mw-muted: #626960;
+  --mw-primary: #202822; --mw-on-primary: #FFFFFF;
+  --mw-accent: #D5ED85; --mw-on-accent: #202822;
+  --mw-hero: #202822; --mw-on-hero: #FFFFFF;
+  --mw-border: #DDE0D7; --mw-control: #7C8577; --mw-focus: #315DA8;
+  --mw-success: #23623D; --mw-success-bg: #E6F1E6;
+  --mw-warning: #87520B; --mw-warning-bg: #FFF1D4;
+  --mw-danger: #B42318; --mw-danger-bg: #FDEBE8;
+  --mw-info: #315DA8; --mw-info-bg: #E9EFFB;
+  --mw-chart-1: #526E48; --mw-chart-2: #91602A; --mw-chart-3: #375C8A; --mw-chart-4: #8A4B78; --mw-chart-5: #68746A;
+  --mw-font: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mw-text-compact: .8125rem; --mw-text-secondary: .875rem; --mw-text-body: 1rem;
+  --mw-text-section: 1.25rem; --mw-text-page: 1.5rem; --mw-text-metric: 1.5rem; --mw-text-hero: 2.25rem;
+  --mw-space-1: .25rem; --mw-space-2: .5rem; --mw-space-3: .75rem; --mw-space-4: 1rem; --mw-space-5: 1.25rem; --mw-space-6: 1.5rem; --mw-space-8: 2rem; --mw-space-10: 2.5rem; --mw-space-12: 3rem; --mw-space-16: 4rem;
+  --mw-radius-sm: .5rem; --mw-radius-md: .75rem; --mw-radius-lg: 1rem; --mw-radius-pill: 999px;
+  --mw-touch: 44px; --mw-field-height: 48px; --mw-sidebar: 224px; --mw-content-max: 1200px;
+  --mw-motion-fast: 140ms; --mw-motion-panel: 200ms; --mw-motion-chart: 220ms; --mw-motion-celebrate: 400ms;
+  --mw-ease: cubic-bezier(.2,.8,.2,1); --mw-shadow-overlay: 0 8px 32px rgb(0 0 0 / .12);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --mw-canvas: #171C18; --mw-surface: #202822; --mw-surface-raised: #29322B; --mw-surface-subtle: #2B352D;
+  --mw-ink: #F5F5F0; --mw-muted: #B0B9AC; --mw-primary: #D5ED85; --mw-on-primary: #202822;
+  --mw-border: #39433B; --mw-control: #879382; --mw-focus: #D5ED85;
+  --mw-success: #A8D8A8; --mw-success-bg: #263B2D; --mw-warning: #F4CE83; --mw-warning-bg: #43351F;
+  --mw-danger: #FFB4A9; --mw-danger-bg: #482B28; --mw-info: #B8CFFF; --mw-info-bg: #29364F;
+  --mw-chart-1: #B6D78F; --mw-chart-2: #F2C17D; --mw-chart-3: #9FBDF3; --mw-chart-4: #E3ABD3; --mw-chart-5: #AAB9AD;
+  --mw-shadow-overlay: 0 8px 32px rgb(0 0 0 / .32);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]), :root[data-theme="system"] {
+    color-scheme: dark;
+    --mw-canvas: #171C18; --mw-surface: #202822; --mw-surface-raised: #29322B; --mw-surface-subtle: #2B352D;
+    --mw-ink: #F5F5F0; --mw-muted: #B0B9AC; --mw-primary: #D5ED85; --mw-on-primary: #202822;
+    --mw-border: #39433B; --mw-control: #879382; --mw-focus: #D5ED85;
+    --mw-success: #A8D8A8; --mw-success-bg: #263B2D; --mw-warning: #F4CE83; --mw-warning-bg: #43351F;
+    --mw-danger: #FFB4A9; --mw-danger-bg: #482B28; --mw-info: #B8CFFF; --mw-info-bg: #29364F;
+    --mw-chart-1: #B6D78F; --mw-chart-2: #F2C17D; --mw-chart-3: #9FBDF3; --mw-chart-4: #E3ABD3; --mw-chart-5: #AAB9AD;
+    --mw-shadow-overlay: 0 8px 32px rgb(0 0 0 / .32);
+  }
+}
+@media (min-width: 1024px) {
+  :root { --mw-text-section: 1.375rem; --mw-text-page: 1.875rem; --mw-text-metric: 1.75rem; --mw-text-hero: 2.75rem; --mw-field-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --mw-motion-fast: 0ms; --mw-motion-panel: 0ms; --mw-motion-chart: 0ms; --mw-motion-celebrate: 0ms; }
+}
+/* Components should use this with a contrast-appropriate separation on all surfaces. */
+.mw-focusable:focus-visible { outline: 2px solid var(--mw-focus); outline-offset: 2px; }
+.mw-money { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }

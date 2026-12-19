@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="MoneyWise is a pocket money and savings tracker for students." />
+    <meta name="theme-color" content="#F7F8F5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111512" media="(prefers-color-scheme: dark)" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./moneywise.svg" />
+    <link rel="apple-touch-icon" href="./mw-180.png" />
+    <title>MoneyWise</title>
+    <script>
+      // Run before the stylesheet is applied. System already works through CSS.
+      try {
+        const preference = JSON.parse(localStorage.getItem('moneywise:device:v1'))?.theme
+        if (preference === 'light' || preference === 'dark') {
+          document.documentElement.dataset.theme = preference
+        }
+      } catch {
+        // Storage may be unavailable. Keep the system appearance.
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Turn on JavaScript to use MoneyWise.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

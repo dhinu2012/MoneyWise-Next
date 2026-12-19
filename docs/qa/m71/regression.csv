@@ -1,0 +1,267 @@
+runner,test_file,case,result
+Vitest,src/app/appearance.test.ts,device appearance recognizes light,passed
+Vitest,src/app/appearance.test.ts,device appearance recognizes dark,passed
+Vitest,src/app/appearance.test.ts,device appearance recognizes system,passed
+Vitest,src/app/appearance.test.ts,device appearance defaults to System for undefined,passed
+Vitest,src/app/appearance.test.ts,device appearance defaults to System for ,passed
+Vitest,src/app/appearance.test.ts,device appearance defaults to System for sepia,passed
+Vitest,src/app/appearance.test.ts,device appearance defaults to System for DARK,passed
+Vitest,src/app/appearance.test.ts,device appearance uses the system appearance only for System,passed
+Vitest,src/app/routes.test.ts,shell routes opens home from its fragment,passed
+Vitest,src/app/routes.test.ts,shell routes opens activity from its fragment,passed
+Vitest,src/app/routes.test.ts,shell routes opens plan from its fragment,passed
+Vitest,src/app/routes.test.ts,shell routes opens insights from its fragment,passed
+Vitest,src/app/routes.test.ts,shell routes opens settings from its fragment,passed
+Vitest,src/app/routes.test.ts,shell routes falls back to Home for ,passed
+Vitest,src/app/routes.test.ts,shell routes falls back to Home for #anything,passed
+Vitest,src/app/routes.test.ts,shell routes falls back to Home for #/unknown,passed
+Vitest,src/app/routes.test.ts,shell routes falls back to Home for #/plan/purchase,passed
+Vitest,src/tests/advanced.test.ts,"protects primary savings first, previews both releases and transfers reservation only",passed
+Vitest,src/tests/advanced.test.ts,"keeps debt out of consumption, reconciles partial payments and preserves linked history",passed
+Vitest,src/tests/advanced.test.ts,"atomically rejects failed, repeated, same-wallet and overdrawn transfers and duplicate repayment commits",passed
+Vitest,src/tests/advanced.test.ts,"keeps the monthly anchor, handles missed dates and never auto-posts",passed
+Vitest,src/tests/entryChoices.test.ts,suggests the last two distinct active categories per type without duplicates,passed
+Vitest,src/tests/forecast.test.ts,"projects only explicit receipts, applies priority and leaves the ledger intact",passed
+Vitest,src/tests/forecast.test.ts,protects deadlines and does not double count repayments or paused schedules,passed
+Vitest,src/tests/forecast.test.ts,uses deterministic fictional paths and rejects invalid allocations,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees ,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees   ,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees .,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees 0,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees 0.00,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees -1,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees +2,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees 2e2,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees 1.001,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees .5,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees 4.,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees NaN,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees Infinity,passed
+Vitest,src/tests/foundations.test.ts,"rejects invalid rupees 2,000",passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees ₹1,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees 1 0,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees 1000000.01,passed
+Vitest,src/tests/foundations.test.ts,rejects invalid rupees 9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999,passed
+Vitest,src/tests/foundations.test.ts,"preserves decimal precision, signed values and Indian grouping",passed
+Vitest,src/tests/foundations.test.ts,"checks operands, products, overflow and directed rounding",passed
+Vitest,src/tests/foundations.test.ts,validates Gregorian dates and rolls over by local calendar day,passed
+Vitest,src/tests/foundations.test.ts,keeps the original monthly anchor and both endpoints,passed
+Vitest,src/tests/foundations.test.ts,sorts newest first and combines inclusive filters without changing totals,passed
+Vitest,src/tests/foundations.test.ts,computes monthly budget status at 79 percent,passed
+Vitest,src/tests/foundations.test.ts,computes monthly budget status at 80 percent,passed
+Vitest,src/tests/foundations.test.ts,computes monthly budget status at 99 percent,passed
+Vitest,src/tests/foundations.test.ts,computes monthly budget status at 100 percent,passed
+Vitest,src/tests/foundations.test.ts,computes monthly budget status at 101 percent,passed
+Vitest,src/tests/foundations.test.ts,compares adjacent weeks and counts only qualifying expenses,passed
+Vitest,src/tests/integrated.test.ts,explains principal exposure even with cash left and no goals or plan,passed
+Vitest,src/tests/integrated.test.ts,"reconciles a multi-goal, multi-wallet backup including repayments, scheduled costs and learning",passed
+Vitest,src/tests/integrated.test.ts,migrates exact legacy evidence once and leaves historical achievement timestamps intact,passed
+Vitest,src/tests/integrity.test.ts,"saves once before publishing, reopens data and derives the new spending share",passed
+Vitest,src/tests/integrity.test.ts,cancels or explicitly confirms a revision-bound release and never restores it on income,passed
+Vitest,src/tests/integrity.test.ts,requires confirmation even when an expense makes the ledger negative,passed
+Vitest,src/tests/integrity.test.ts,changes reservations without creating entries and protects reductions or deletion,passed
+Vitest,src/tests/integrity.test.ts,restores a deleted transaction and prior reserve together as a new revision,passed
+Vitest,src/tests/integrity.test.ts,blocks unsafe undo after expired,passed
+Vitest,src/tests/integrity.test.ts,blocks unsafe undo after intervening,passed
+Vitest,src/tests/integrity.test.ts,blocks unsafe undo after rollback,passed
+Vitest,src/tests/integrity.test.ts,supports explicit plan and budget changes with no ledger impact,passed
+Vitest,src/tests/integrity.test.ts,retains last good snapshot and retries a quota failure,passed
+Vitest,src/tests/integrity.test.ts,retains last good snapshot and retries a write failure,passed
+Vitest,src/tests/integrity.test.ts,blocks unavailable storage at boot and between preview and save,passed
+Vitest,src/tests/integrity.test.ts,"preserves unreadable data for private recovery, case 0",passed
+Vitest,src/tests/integrity.test.ts,"preserves unreadable data for private recovery, case 1",passed
+Vitest,src/tests/integrity.test.ts,"preserves unreadable data for private recovery, case 2",passed
+Vitest,src/tests/integrity.test.ts,"preserves unreadable data for private recovery, case 3",passed
+Vitest,src/tests/integrity.test.ts,"preserves unreadable data for private recovery, case 4",passed
+Vitest,src/tests/integrity.test.ts,"preserves unreadable data for private recovery, case 5",passed
+Vitest,src/tests/integrity.test.ts,"rejects changed revisions, same-revision replacements, and a last-moment race",passed
+Vitest,src/tests/integrity.test.ts,refuses a mismatched repository revision even with matching raw data,passed
+Vitest,src/tests/integrity.test.ts,"isolates new, normal, demo and device keys across reloads",passed
+Vitest,src/tests/integrity.test.ts,retains future data after local clock rollback and blocks newly future entries,passed
+Vitest,src/tests/integrity.test.ts,signals relevant external changes and detaches listeners without overwriting drafts,passed
+Vitest,src/tests/integrity.test.ts,preserves a broken demo on explicit entry and rejects revision overflow before writing,passed
+Vitest,src/tests/integrity.test.ts,rejects invalid command payloads and duplicate generated identities,passed
+Vitest,src/tests/integrity.test.ts,permits keeping an archived reference on edit while excluding it from new records,passed
+Vitest,src/tests/integrity.test.ts,"rejects unknown fields, invalid references, bounds, classifications and duplicate keys",passed
+Vitest,src/tests/integrity.test.ts,"rejects normal, unconfirmed and stale demo resets and preserves records on failure",passed
+Vitest,src/tests/migration.test.ts,opens M6 data without a write and upgrades once after a successful commit,passed
+Vitest,src/tests/migration.test.ts,"validates v1 backups, mode and incomplete legacy snapshots",passed
+Vitest,src/tests/overview.test.ts,presents only configured allocations and preserves the lifetime expense weights,passed
+Vitest,src/tests/overview.test.ts,distinguishes the maximum eligible reservation from a shortfall and an achieved goal,passed
+Vitest,src/tests/overview.test.ts,uses calendar deadlines and displays no daily rate after the deadline,passed
+Vitest,src/tests/overview.test.ts,round-trips saved paise into an editable amount without currency symbols or grouping,passed
+Vitest,src/tests/overview.test.ts,never rounds a partially funded goal to zero or completion,passed
+Vitest,src/tests/personal.test.ts,"handles leap dates, empty days and distinct frequent choices",passed
+Vitest,src/tests/personal.test.ts,"keeps IDs stable and refuses duplicates, default archive and false lesson evidence",passed
+Vitest,src/tests/planner.test.ts,requires explicit days and preserves totals when remaining commitments change,passed
+Vitest,src/tests/planner.test.ts,excludes expected income and clamps Jan 31 without losing the March anchor,passed
+Vitest,src/tests/points.test.ts,"unlocks a level without money, with one award per check and Monday window",passed
+Vitest,src/tests/points.test.ts,"grants fixed first actions, keeps reflection independent and rejects duplicate keys",passed
+Vitest,src/tests/points.test.ts,"keeps once-only awards across failed writes, undo, stale repeats, old backup and reopen",passed
+Vitest,src/tests/projections.test.ts,matches the baseline without crediting future allowance or subtracting budgets,passed
+Vitest,src/tests/projections.test.ts,previews 25000 paise without moving the deadline or modifying the workspace,passed
+Vitest,src/tests/projections.test.ts,previews 35000 paise without moving the deadline or modifying the workspace,passed
+Vitest,src/tests/projections.test.ts,previews 40000 paise without moving the deadline or modifying the workspace,passed
+Vitest,src/tests/projections.test.ts,previews 50000 paise without moving the deadline or modifying the workspace,passed
+Vitest,src/tests/projections.test.ts,previews 60000 paise without moving the deadline or modifying the workspace,passed
+Vitest,src/tests/projections.test.ts,previews 90000 paise without moving the deadline or modifying the workspace,passed
+Vitest,src/tests/projections.test.ts,previews 100000 paise without moving the deadline or modifying the workspace,passed
+Vitest,src/tests/projections.test.ts,shows the alternative and the selected category impact independently,passed
+Vitest,src/tests/projections.test.ts,"separates prior shortfalls, new uncovered expenses and negative balance",passed
+Vitest,src/tests/projections.test.ts,handles inactive goals and uneven daily requirements,passed
+Vitest,src/tests/projections.test.ts,uses explicit planning assumptions and excludes refill day,passed
+Vitest,src/tests/projections.test.ts,caps daily projections to the deadline and credits a total once,passed
+Vitest,src/tests/projections.test.ts,conserves every paisa across a range of hypothetical prices and commitments,passed
+Vitest,src/tests/projections.test.ts,"checks monthly, lump and inflation against independent decimal fixtures",passed
+Vitest,src/tests/projections.test.ts,allows losses in risk scenarios and in both sides of a mixture,passed
+Vitest,src/tests/projections.test.ts,"rejects invalid horizons, unsafe or nonfinite amounts and out of range rates",passed
+Vitest,src/tests/purchase.test.ts,suppresses invalid and blank previews and distinguishes zero from an unfunded purchase,passed
+Vitest,src/tests/purchase.test.ts,"carries only additional shortfalls, handles a fully funded goal losing its reserve and preserves the ledger",passed
+Vitest,src/tests/purchase.test.ts,reports the correct outcome at each boundary with or without a goal,passed
+Vitest,src/tests/review.test.ts,"reaches exact milestones once, including skipped levels, without altering the ledger",passed
+Vitest,src/tests/review.test.ts,"prioritizes shortfalls, exact monthly thresholds, patterns and evidence without duplicates",passed
+Vitest,src/tests/review.test.ts,keeps the payment and the unpaid remainder separate across an adjustment,passed
+Vitest,src/tests/scenarios.test.ts,"checks the graph endpoint, fixed signs and bounds independently",passed
+Vitest,src/tests/scenarios.test.ts,"compares identical end months, losses, inflation and no growth",passed
+Vitest,src/tests/scenarios.test.ts,conserves allocation weights and reflects a joint loss,passed
+Vitest,src/tests/transfer.test.ts,"quotes all text, prevents formula cells and respects report dates",passed
+Vitest,src/tests/transfer.test.ts,"rejects corrupt, future, invalid, oversized, unsupported and cross-mode files",passed
+Vitest,src/tests/transfer.test.ts,"binds replacement to revision, validates before a single write and preserves the last good snapshot",passed
+chromium,e2e/m0-shell.spec.ts,"empty production shell supports keyboard, direct navigation and browser history",passed
+chromium,e2e/m0-shell.spec.ts,"appearance follows the OS, stays on the current page and persists explicit choices",passed
+chromium,e2e/m0-shell.spec.ts,invalid preference falls back to System,passed
+chromium,e2e/m0-shell.spec.ts,navigation and empty states fit compact through desktop viewports,passed
+chromium,e2e/m0-shell.spec.ts,boot applies stored appearance even if the app bundle never loads,passed
+chromium,e2e/m0-shell.spec.ts,appearance remains usable when storage is denied,passed
+chromium,e2e/m2-tracker.spec.ts,F1–F6 tracker journey at 320,passed
+chromium,e2e/m2-tracker.spec.ts,F1–F6 tracker journey at 390,passed
+chromium,e2e/m2-tracker.spec.ts,F1–F6 tracker journey at 768,passed
+chromium,e2e/m2-tracker.spec.ts,F1–F6 tracker journey at 1440,passed
+chromium,e2e/m2-tracker.spec.ts,"release consent, cancellation, undo, goal edits and deletion",passed
+chromium,e2e/m2-tracker.spec.ts,"validation, keyboard, reduced motion, backdated search and date filters",passed
+chromium,e2e/m2-tracker.spec.ts,due today and overdue follow local midnight,passed
+chromium,e2e/m2-tracker.spec.ts,"quota failure keeps draft and permits retry, invalid stored data survives",passed
+chromium,e2e/m2-tracker.spec.ts,stale editor blocks overwrites and reloads latest entries,passed
+chromium,e2e/m2-tracker.spec.ts,"compact touch sheet, invalid goal, insufficient reserve and long labels",passed
+chromium,e2e/m2-tracker.spec.ts,browser Back protects a draft and Escape returns focus without a write,passed
+chromium,e2e/m2-tracker.spec.ts,unavailable storage blocks writes and unsupported data stays intact,passed
+chromium,e2e/m31.spec.ts,Quick Add suggestions and automated entry timing,passed
+chromium,e2e/m31.spec.ts,"manual period, invalid input, commitment edits, shortfall and removal",passed
+chromium,e2e/m31.spec.ts,"demo, planner, decision and isolation at 320",passed
+chromium,e2e/m31.spec.ts,"demo, planner, decision and isolation at 390",passed
+chromium,e2e/m31.spec.ts,"demo, planner, decision and isolation at 768",passed
+chromium,e2e/m31.spec.ts,"demo, planner, decision and isolation at 1440",passed
+chromium,e2e/m31.spec.ts,demo creation failure cannot route an entry into the normal workspace,passed
+chromium,e2e/m31.spec.ts,"no goal, negative balance, existing shortfall and deadline changes are explicit",passed
+chromium,e2e/m31.spec.ts,"keyboard preview with a funded goal, capped alternative and no write on navigation",passed
+chromium,e2e/m32.spec.ts,planning and growth without ledger writes 390,passed
+chromium,e2e/m32.spec.ts,planning and growth without ledger writes 1440,passed
+chromium,e2e/m32.spec.ts,"refill and net schedule, seven-day purchases",passed
+chromium,e2e/m4.spec.ts,"budget, labels, review and commitments 390",passed
+chromium,e2e/m4.spec.ts,"budget, labels, review and commitments 1440",passed
+chromium,e2e/m4.spec.ts,milestones persist and lessons never write to the ledger,passed
+chromium,e2e/m5.spec.ts,"first use, immediate consecutive saves, navigation and reduced motion",passed
+chromium,e2e/m5.spec.ts,"category history, archive, day filters and month navigation",passed
+chromium,e2e/m5.spec.ts,"wishlist round trip, milestone and education award",passed
+chromium,e2e/m5.spec.ts,"local downloads, preview, invalid input, atomic restore and cross-mode refusal",passed
+chromium,e2e/m5.spec.ts,"light, dark and system tool views 390",passed
+chromium,e2e/m5.spec.ts,"light, dark and system tool views 1440",passed
+chromium,e2e/m6.spec.ts,populated route and privacy audit 320,passed
+chromium,e2e/m6.spec.ts,populated route and privacy audit 375,passed
+chromium,e2e/m6.spec.ts,populated route and privacy audit 390,passed
+chromium,e2e/m6.spec.ts,populated route and privacy audit 768,passed
+chromium,e2e/m6.spec.ts,populated route and privacy audit 1024,passed
+chromium,e2e/m6.spec.ts,populated route and privacy audit 1440,passed
+chromium,e2e/m6.spec.ts,twofold CSS zoom and long category text reflow,passed
+chromium,e2e/m6.spec.ts,each milestone appears once and a funded goal stays funded when skipping a purchase,passed
+chromium,e2e/m6.spec.ts,contextual learning is optional and current versus prior spending is live,passed
+chromium,e2e/m71.spec.ts,"audit account separates cash, protected amounts, purchase and saving outcomes",passed
+chromium,e2e/m71.spec.ts,"reservation consequence, direct repayment and confirmation cancellation preserve cash",passed
+chromium,e2e/m71.spec.ts,back from Grow preserves the check and blocks double counting an allowance,passed
+chromium,e2e/m71.spec.ts,"weekly and lifetime views, progress, confirmations and accessible contrast",passed
+chromium,e2e/m7b.spec.ts,independent priority goals and purchase release consent,passed
+chromium,e2e/m7b.spec.ts,"wallet transfer, tagged expense, loan and partial settlement",passed
+chromium,e2e/m7b.spec.ts,scheduled receipt requires confirmation and remains after schedule deletion,passed
+chromium,e2e/m7c.spec.ts,forecast and hypothetical portfolio are separate from both ledgers,passed
+chromium,e2e/m7d.spec.ts,learning and reflection level up without cash or a transaction,passed
+chromium,e2e/m7d.spec.ts,demo awards are isolated and reduced motion gives static feedback,passed
+chromium,e2e/m7e.spec.ts,"complete shell reopens offline, lazy navigation, ledger and savings work through reconnection",passed
+chromium,e2e/m7e.spec.ts,updating only the shell waits for the draft and preserves v1 through v2,passed
+chromium,e2e/m7f.spec.ts,advanced screens and keyboard at 320,passed
+chromium,e2e/m7f.spec.ts,advanced screens and keyboard at 375,passed
+chromium,e2e/m7f.spec.ts,advanced screens and keyboard at 390,passed
+chromium,e2e/m7f.spec.ts,advanced screens and keyboard at 768,passed
+chromium,e2e/m7f.spec.ts,advanced screens and keyboard at 1024,passed
+chromium,e2e/m7f.spec.ts,advanced screens and keyboard at 1440,passed
+chromium,e2e/m7f.spec.ts,a loan alone cannot fund a flexible purchase,passed
+chromium,e2e/m7f.spec.ts,post-save render sample reduce,passed
+chromium,e2e/m7f.spec.ts,post-save render sample no-preference,passed
+webkit,e2e/m0-shell.spec.ts,"empty production shell supports keyboard, direct navigation and browser history",passed
+webkit,e2e/m0-shell.spec.ts,navigation and empty states fit compact through desktop viewports,passed
+webkit,e2e/m0-shell.spec.ts,"appearance follows the OS, stays on the current page and persists explicit choices",passed
+webkit,e2e/m0-shell.spec.ts,boot applies stored appearance even if the app bundle never loads,passed
+webkit,e2e/m0-shell.spec.ts,invalid preference falls back to System,passed
+webkit,e2e/m0-shell.spec.ts,appearance remains usable when storage is denied,passed
+webkit,e2e/m2-tracker.spec.ts,F1–F6 tracker journey at 320,passed
+webkit,e2e/m2-tracker.spec.ts,F1–F6 tracker journey at 390,passed
+webkit,e2e/m2-tracker.spec.ts,F1–F6 tracker journey at 768,passed
+webkit,e2e/m2-tracker.spec.ts,F1–F6 tracker journey at 1440,passed
+webkit,e2e/m2-tracker.spec.ts,"release consent, cancellation, undo, goal edits and deletion",passed
+webkit,e2e/m2-tracker.spec.ts,"validation, keyboard, reduced motion, backdated search and date filters",passed
+webkit,e2e/m2-tracker.spec.ts,due today and overdue follow local midnight,passed
+webkit,e2e/m2-tracker.spec.ts,"quota failure keeps draft and permits retry, invalid stored data survives",passed
+webkit,e2e/m2-tracker.spec.ts,stale editor blocks overwrites and reloads latest entries,passed
+webkit,e2e/m2-tracker.spec.ts,"compact touch sheet, invalid goal, insufficient reserve and long labels",passed
+webkit,e2e/m2-tracker.spec.ts,browser Back protects a draft and Escape returns focus without a write,passed
+webkit,e2e/m2-tracker.spec.ts,unavailable storage blocks writes and unsupported data stays intact,passed
+webkit,e2e/m31.spec.ts,"manual period, invalid input, commitment edits, shortfall and removal",passed
+webkit,e2e/m31.spec.ts,Quick Add suggestions and automated entry timing,passed
+webkit,e2e/m31.spec.ts,"demo, planner, decision and isolation at 320",passed
+webkit,e2e/m31.spec.ts,"demo, planner, decision and isolation at 390",passed
+webkit,e2e/m31.spec.ts,"demo, planner, decision and isolation at 768",passed
+webkit,e2e/m31.spec.ts,"demo, planner, decision and isolation at 1440",passed
+webkit,e2e/m31.spec.ts,demo creation failure cannot route an entry into the normal workspace,passed
+webkit,e2e/m31.spec.ts,"no goal, negative balance, existing shortfall and deadline changes are explicit",passed
+webkit,e2e/m31.spec.ts,"keyboard preview with a funded goal, capped alternative and no write on navigation",passed
+webkit,e2e/m32.spec.ts,planning and growth without ledger writes 390,passed
+webkit,e2e/m32.spec.ts,planning and growth without ledger writes 1440,passed
+webkit,e2e/m32.spec.ts,"refill and net schedule, seven-day purchases",passed
+webkit,e2e/m4.spec.ts,"budget, labels, review and commitments 390",passed
+webkit,e2e/m4.spec.ts,"budget, labels, review and commitments 1440",passed
+webkit,e2e/m4.spec.ts,milestones persist and lessons never write to the ledger,passed
+webkit,e2e/m5.spec.ts,"first use, immediate consecutive saves, navigation and reduced motion",passed
+webkit,e2e/m5.spec.ts,"category history, archive, day filters and month navigation",passed
+webkit,e2e/m5.spec.ts,"wishlist round trip, milestone and education award",passed
+webkit,e2e/m5.spec.ts,"local downloads, preview, invalid input, atomic restore and cross-mode refusal",passed
+webkit,e2e/m5.spec.ts,"light, dark and system tool views 390",passed
+webkit,e2e/m5.spec.ts,"light, dark and system tool views 1440",passed
+webkit,e2e/m6.spec.ts,populated route and privacy audit 320,passed
+webkit,e2e/m6.spec.ts,populated route and privacy audit 375,passed
+webkit,e2e/m6.spec.ts,populated route and privacy audit 390,passed
+webkit,e2e/m6.spec.ts,populated route and privacy audit 768,passed
+webkit,e2e/m6.spec.ts,populated route and privacy audit 1024,passed
+webkit,e2e/m6.spec.ts,populated route and privacy audit 1440,passed
+webkit,e2e/m6.spec.ts,twofold CSS zoom and long category text reflow,passed
+webkit,e2e/m6.spec.ts,each milestone appears once and a funded goal stays funded when skipping a purchase,passed
+webkit,e2e/m6.spec.ts,contextual learning is optional and current versus prior spending is live,passed
+webkit,e2e/m71.spec.ts,"audit account separates cash, protected amounts, purchase and saving outcomes",passed
+webkit,e2e/m71.spec.ts,"reservation consequence, direct repayment and confirmation cancellation preserve cash",passed
+webkit,e2e/m71.spec.ts,back from Grow preserves the check and blocks double counting an allowance,passed
+webkit,e2e/m71.spec.ts,"weekly and lifetime views, progress, confirmations and accessible contrast",passed
+webkit,e2e/m7b.spec.ts,independent priority goals and purchase release consent,passed
+webkit,e2e/m7b.spec.ts,"wallet transfer, tagged expense, loan and partial settlement",passed
+webkit,e2e/m7b.spec.ts,scheduled receipt requires confirmation and remains after schedule deletion,passed
+webkit,e2e/m7c.spec.ts,forecast and hypothetical portfolio are separate from both ledgers,passed
+webkit,e2e/m7d.spec.ts,learning and reflection level up without cash or a transaction,passed
+webkit,e2e/m7d.spec.ts,demo awards are isolated and reduced motion gives static feedback,passed
+webkit,e2e/m7e.spec.ts,"complete shell reopens offline, lazy navigation, ledger and savings work through reconnection",passed
+webkit,e2e/m7f.spec.ts,advanced screens and keyboard at 320,passed
+webkit,e2e/m7f.spec.ts,advanced screens and keyboard at 375,passed
+webkit,e2e/m7e.spec.ts,updating only the shell waits for the draft and preserves v1 through v2,passed
+webkit,e2e/m7f.spec.ts,advanced screens and keyboard at 390,passed
+webkit,e2e/m7f.spec.ts,advanced screens and keyboard at 768,passed
+webkit,e2e/m7f.spec.ts,advanced screens and keyboard at 1024,passed
+webkit,e2e/m7f.spec.ts,advanced screens and keyboard at 1440,passed
+webkit,e2e/m7f.spec.ts,a loan alone cannot fund a flexible purchase,passed
+webkit,e2e/m7f.spec.ts,post-save render sample reduce,passed
+webkit,e2e/m7f.spec.ts,post-save render sample no-preference,passed

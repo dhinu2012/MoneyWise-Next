@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MoneyWise M8.2 — Before &amp; After Gallery</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; padding: 2rem clamp(1rem, 4vw, 3rem); background: #F7F8F5; color: #171A17; line-height: 1.5; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111512; color: #F2F4F0; }
+      .card { background: #1B201C !important; border-color: #2F3831 !important; }
+      .meta { color: #A6B0A7 !important; }
+    }
+    header { max-width: 1120px; margin: 0 auto 2rem; }
+    h1 { margin: 0 0 .35rem; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.03em; }
+    .meta { color: #59605A; margin: 0; }
+    main { max-width: 1120px; margin: 0 auto; display: grid; gap: 1.5rem; }
+    .card { background: #FFFFFF; border: 1px solid #E2E5E0; border-radius: 1.25rem; padding: 1.25rem; }
+    .card h2 { margin: 0 0 .25rem; font-size: 1.15rem; }
+    .card p { margin: 0 0 1rem; font-size: .92rem; }
+    .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; align-items: start; }
+    figure { margin: 0; }
+    figcaption { font-size: .82rem; font-weight: 600; margin-bottom: .4rem; opacity: .82; }
+    img { width: 100%; height: auto; border-radius: .75rem; border: 1px solid rgb(128 128 128 / .25); display: block; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MoneyWise M8.2 — Before &amp; After Gallery</h1>
+    <p class="meta">Headless Google Chrome captures against fictional demo &amp; <code>fictional-m71.json</code> profiles · Phases 1–8 · 19 December 2026.</p>
+  </header>
+  <main>
+    <section class="card" id="empty-home">
+      <h2>1. Empty Home (320px Dark)</h2>
+      <p class="meta">Merged duplicate Welcome box into one calm Midnight hero: words 64→52, ₹ figures 4→1, Skip target ≥44×44px, perfect circular icon.</p>
+      <div class="pair">
+        <figure><figcaption>Before (23c7c70)</figcaption><img src="before-empty-home-320-dark.png" alt="Empty Home before" /></figure>
+        <figure><figcaption>After (M8.2)</figcaption><img src="after-empty-home-320-dark.png" alt="Empty Home after" /></figure>
+      </div>
+    </section>
+
+    <section class="card" id="home-390">
+      <h2>2. Home &amp; Debt-Bearing Balance (390px Light)</h2>
+      <p class="meta">Lime Budget Rule (neutral Demo pill), single progress ring with ARIA role, and inline <code>incl. +₹60 loans</code> note on the debt-bearing profile.</p>
+      <div class="pair">
+        <figure><figcaption>Before — Demo (23c7c70)</figcaption><img src="before-home-390-light.png" alt="Home before" /></figure>
+        <figure><figcaption>After — Demo (M8.2)</figcaption><img src="after-home-390-light.png" alt="Home after" /></figure>
+        <figure><figcaption>Before — Debt profile (M7.2)</figcaption><img src="before-debt-home-390-light.png" alt="Debt Home before" /></figure>
+        <figure><figcaption>After — Debt profile (M8.2)</figcaption><img src="after-debt-home-390-light.png" alt="Debt Home after" /></figure>
+      </div>
+    </section>
+
+    <section class="card" id="home-768">
+      <h2>3. Tablet 768px &amp; Desktop 1440px Dark</h2>
+      <p class="meta">Eliminated blank right-hand column at 768px; lifted dark hero surface (#1E2720) with crisp rim (#3B4B3F); removed competing sidebar lime slab.</p>
+      <div class="pair">
+        <figure><figcaption>Before 768px Dark</figcaption><img src="before-home-768-dark.png" alt="Tablet before" /></figure>
+        <figure><figcaption>After 768px Dark</figcaption><img src="after-home-768-dark.png" alt="Tablet after" /></figure>
+        <figure><figcaption>Before 1440px Dark</figcaption><img src="before-home-1440-dark.png" alt="Desktop before" /></figure>
+        <figure><figcaption>After 1440px Dark</figcaption><img src="after-home-1440-dark.png" alt="Desktop after" /></figure>
+      </div>
+    </section>
+
+    <section class="card" id="quick-add">
+      <h2>4. Quick Add Sheet (390px Light)</h2>
+      <p class="meta">Bordered boxes 24→5 (−79%), duplicate ₹0 removed, amount-first hero, borderless tonal category chips &amp; keypad keys, sliding Spent/Received pill.</p>
+      <div class="pair">
+        <figure><figcaption>Before</figcaption><img src="before-quickadd-390-light.png" alt="Quick Add before" /></figure>
+        <figure><figcaption>After</figcaption><img src="after-quickadd-390-light.png" alt="Quick Add after" /></figure>
+      </div>
+    </section>
+
+    <section class="card" id="before-you-buy">
+      <h2>5. Before You Buy — ₹250 Preview (390px Light)</h2>
+      <p class="meta">Collapsible keypad keeps verdict, Available ₹350→₹100 pill &amp; goal bar visible in first viewport; quick ₹50–₹500 presets; bordered boxes 18→7.</p>
+      <div class="pair">
+        <figure><figcaption>Before</figcaption><img src="before-buy250-390-light.png" alt="Before You Buy before" /></figure>
+        <figure><figcaption>After</figcaption><img src="after-buy250-390-light.png" alt="Before You Buy after" /></figure>
+      </div>
+    </section>
+
+    <section class="card" id="plan">
+      <h2>6. Plan &amp; Spending Plan (390px &amp; 1440px Light)</h2>
+      <p class="meta">Student-intent groups with Grow &amp; Things I want icon tiles, empty ₹0/₹0 hints hidden, and 1 stacked proportional split bar on Spending plan.</p>
+      <div class="pair">
+        <figure><figcaption>Before Plan 1440px</figcaption><img src="before-plan-1440-light.png" alt="Plan 1440 before" /></figure>
+        <figure><figcaption>After Plan 1440px</figcaption><img src="after-plan-1440-light.png" alt="Plan 1440 after" /></figure>
+        <figure><figcaption>Before Spending plan 390px</figcaption><img src="before-spending-390-light.png" alt="Spending plan before" /></figure>
+        <figure><figcaption>After Spending plan 390px</figcaption><img src="after-spending-390-light.png" alt="Spending plan after" /></figure>
+      </div>
+    </section>
+
+    <section class="card" id="review">
+      <h2>7. Review Spending Story (390px Light &amp; 1440px Dark)</h2>
+      <p class="meta">Personal story headline, soft comparison card, stacked Needs/Wants/Not labelled bar, and highlighted Suggested next step card.</p>
+      <div class="pair">
+        <figure><figcaption>Before 390px Light</figcaption><img src="before-insights-390-light.png" alt="Review before" /></figure>
+        <figure><figcaption>After 390px Light</figcaption><img src="after-insights-390-light.png" alt="Review after" /></figure>
+        <figure><figcaption>After 1440px Dark</figcaption><img src="after-insights-1440-dark.png" alt="Review 1440 Dark after" /></figure>
+      </div>
+    </section>
+
+    <section class="card" id="grow">
+      <h2>8. Grow &amp; Money Ahead Forecast (390px Light)</h2>
+      <p class="meta">Solid curve, shaded translucent gain/loss gap polygon, axis ticks &amp; endpoint dots, styled range slider, semantic Loss/Flat/Gain pills, and segmented horizon selectors.</p>
+      <div class="pair">
+        <figure><figcaption>Before Grow</figcaption><img src="before-grow-390-light.png" alt="Grow before" /></figure>
+        <figure><figcaption>After Grow (+8% Gain)</figcaption><img src="after-grow-390-light.png" alt="Grow after" /></figure>
+        <figure><figcaption>After Grow (−5% Loss)</figcaption><img src="after-grow-loss-390-light.png" alt="Grow loss after" /></figure>
+        <figure><figcaption>After Forecast</figcaption><img src="after-forecast-390-light.png" alt="Forecast after" /></figure>
+      </div>
+    </section>
+
+    <section class="card" id="history">
+      <h2>9. History Timeline (390px Light)</h2>
+      <p class="meta">Removed repetitive “Expense · No wallet” default labels; added circular icons &amp; chevrons to lending/transfer rows.</p>
+      <div class="pair">
+        <figure><figcaption>Before</figcaption><img src="before-activity-390-light.png" alt="History before" /></figure>
+        <figure><figcaption>After</figcaption><img src="after-activity-390-light.png" alt="History after" /></figure>
+      </div>
+    </section>
+
+    <section class="card" id="goals">
+      <h2>10. My Goals (390px Light)</h2>
+      <p class="meta">Replaced raw neon-green browser <code>&lt;progress&gt;</code> bar with <code>GoalEmblem</code> ring and themed rounded progress bar.</p>
+      <div class="pair">
+        <figure><figcaption>Before</figcaption><img src="before-goals-390-light.png" alt="Goals before" /></figure>
+        <figure><figcaption>After</figcaption><img src="after-goals-390-light.png" alt="Goals after" /></figure>
+      </div>
+    </section>
+
+    <section class="card" id="progress">
+      <h2>11. My Progress &amp; Habit Points (390px Light)</h2>
+      <p class="meta">Replaced dashed wireframe achievement boxes with soft tonal collectible tiles, left-aligned ← Review, and clarified HP source.</p>
+      <div class="pair">
+        <figure><figcaption>Before</figcaption><img src="before-progress-390-light.png" alt="Progress before" /></figure>
+        <figure><figcaption>After</figcaption><img src="after-progress-390-light.png" alt="Progress after" /></figure>
+      </div>
+    </section>
+
+    <section class="card" id="settings">
+      <h2>12. Settings Appearance &amp; Keyboard Focus Cue (390px Light)</h2>
+      <p class="meta">Sliding System/Light/Dark radio control, layout-stable lazy skeletons, and crisp 3px inset top focus cue replacing the full-viewport blue border.</p>
+      <div class="pair">
+        <figure><figcaption>Before Settings</figcaption><img src="before-settings-390-light.png" alt="Settings before" /></figure>
+        <figure><figcaption>After Settings</figcaption><img src="after-settings-390-light.png" alt="Settings after" /></figure>
+        <figure><figcaption>After Keyboard Route Focus</figcaption><img src="after-plan-kbfocus-390-light.png" alt="Keyboard focus cue" /></figure>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

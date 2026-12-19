@@ -1,0 +1,91 @@
+section,state,width,theme,m71,m72
+Home and navigation,activity-default,1440,dark,../m71-polish/after/activity-default-1440-dark-view.png,after/activity-default-1440-dark-view.png
+Home and navigation,activity-default,390,light,../m71-polish/after/activity-default-390-light-view.png,after/activity-default-390-light-view.png
+Home and navigation,home-default,1440,dark,../m71-polish/after/home-default-1440-dark-view.png,after/home-default-1440-dark-view.png
+Home and navigation,home-default,1440,light,../m71-polish/after/home-default-1440-light-view.png,after/home-default-1440-light-view.png
+Home and navigation,home-default,390,dark,../m71-polish/after/home-default-390-dark-view.png,after/home-default-390-dark-view.png
+Home and navigation,home-default,390,light,../m71-polish/after/home-default-390-light-view.png,after/home-default-390-light-view.png
+Home and navigation,insights-default,1440,dark,../m71-polish/after/insights-default-1440-dark-view.png,after/insights-default-1440-dark-view.png
+Home and navigation,insights-default,1440,light,../m71-polish/after/insights-default-1440-light-view.png,after/insights-default-1440-light-view.png
+Home and navigation,insights-default,390,dark,../m71-polish/after/insights-default-390-dark-view.png,after/insights-default-390-dark-view.png
+Home and navigation,insights-default,390,light,../m71-polish/after/insights-default-390-light-view.png,after/insights-default-390-light-view.png
+Home and navigation,plan-default,1440,dark,../m71-polish/after/plan-default-1440-dark-view.png,after/plan-default-1440-dark-view.png
+Home and navigation,plan-default,1440,light,../m71-polish/after/plan-default-1440-light-view.png,after/plan-default-1440-light-view.png
+Home and navigation,plan-default,390,dark,../m71-polish/after/plan-default-390-dark-view.png,after/plan-default-390-dark-view.png
+Home and navigation,plan-default,390,light,../m71-polish/after/plan-default-390-light-view.png,after/plan-default-390-light-view.png
+Quick Add and records,empty-history,390,light,,after/empty-history-390-light-view.png
+Quick Add and records,empty-home,390,light,,after/empty-home-390-light-view.png
+Quick Add and records,money,1440,dark,../m71-polish/after/money-1440-dark-view.png,after/money-1440-dark-view.png
+Quick Add and records,money,390,light,../m71-polish/after/money-390-light-view.png,after/money-390-light-view.png
+Quick Add and records,money-received,390,light,,after/money-received-390-light-view.png
+Quick Add and records,notes,1440,dark,,after/notes-1440-dark-view.png
+Quick Add and records,notes,390,light,,after/notes-390-light-view.png
+Quick Add and records,picker,1440,dark,,after/picker-1440-dark-view.png
+Quick Add and records,picker,390,light,,after/picker-390-light-view.png
+Quick Add and records,quick-add-default,1440,dark,../m71-polish/after/quick-add-default-1440-dark-view.png,after/quick-add-default-1440-dark-view.png
+Quick Add and records,quick-add-default,390,light,../m71-polish/after/quick-add-default-390-light-view.png,after/quick-add-default-390-light-view.png
+Quick Add and records,quick-add-food,1440,dark,../m71-polish/after/quick-add-food-1440-dark-view.png,after/quick-add-food-1440-dark-view.png
+Quick Add and records,quick-add-food,1440,light,../m71-polish/after/quick-add-food-1440-light-view.png,after/quick-add-food-1440-light-view.png
+Quick Add and records,quick-add-food,390,dark,../m71-polish/after/quick-add-food-390-dark-view.png,after/quick-add-food-390-dark-view.png
+Quick Add and records,quick-add-food,390,light,../m71-polish/after/quick-add-food-390-light-view.png,after/quick-add-food-390-light-view.png
+Quick Add and records,saved,1440,dark,,after/saved-1440-dark-view.png
+Quick Add and records,saved,390,light,,after/saved-390-light-view.png
+Quick Add and records,settings-default,1440,dark,../m71-polish/after/settings-default-1440-dark-view.png,after/settings-default-1440-dark-view.png
+Quick Add and records,settings-default,390,light,../m71-polish/after/settings-default-390-light-view.png,after/settings-default-390-light-view.png
+A savings goal from start to finish,Add to savings,1440,dark,,after/Add to savings-1440-dark-view.png
+A savings goal from start to finish,Add to savings,390,light,,after/Add to savings-390-light-view.png
+A savings goal from start to finish,collection,390,light,,after/collection-390-light-view.png
+A savings goal from start to finish,completion-celebration,390,light,,after/completion-celebration-390-light-view.png
+A savings goal from start to finish,completion-confirm,390,light,,after/completion-confirm-390-light-view.png
+A savings goal from start to finish,goals-default,1440,dark,,after/goals-default-1440-dark-view.png
+A savings goal from start to finish,goals-default,390,light,,after/goals-default-390-light-view.png
+A savings goal from start to finish,target-reached,390,light,,after/target-reached-390-light-view.png
+Spending outcomes and plans,breakdown-default,1440,dark,,after/breakdown-default-1440-dark-view.png
+Spending outcomes and plans,breakdown-default,390,light,,after/breakdown-default-390-light-view.png
+Spending outcomes and plans,buy-default,1440,dark,../m71-polish/after/buy-default-1440-dark-view.png,after/buy-default-1440-dark-view.png
+Spending outcomes and plans,buy-default,390,light,../m71-polish/after/buy-default-390-light-view.png,after/buy-default-390-light-view.png
+Spending outcomes and plans,buy-price-1000,1440,dark,../m71-polish/after/buy-price-1000-1440-dark-view.png,after/buy-price-1000-1440-dark-view.png
+Spending outcomes and plans,buy-price-1000,390,light,../m71-polish/after/buy-price-1000-390-light-view.png,after/buy-price-1000-390-light-view.png
+Spending outcomes and plans,buy-price-250,1440,dark,../m71-polish/after/buy-price-250-1440-dark-view.png,after/buy-price-250-1440-dark-view.png
+Spending outcomes and plans,buy-price-250,1440,light,../m71-polish/after/buy-price-250-1440-light-view.png,after/buy-price-250-1440-light-view.png
+Spending outcomes and plans,buy-price-250,390,dark,../m71-polish/after/buy-price-250-390-dark-view.png,after/buy-price-250-390-dark-view.png
+Spending outcomes and plans,buy-price-250,390,light,../m71-polish/after/buy-price-250-390-light-view.png,after/buy-price-250-390-light-view.png
+Spending outcomes and plans,buy-price-400,1440,dark,../m71-polish/after/buy-price-400-1440-dark-view.png,after/buy-price-400-1440-dark-view.png
+Spending outcomes and plans,buy-price-400,390,light,../m71-polish/after/buy-price-400-390-light-view.png,after/buy-price-400-390-light-view.png
+Spending outcomes and plans,feasibility-default,1440,dark,,after/feasibility-default-1440-dark-view.png
+Spending outcomes and plans,feasibility-default,390,light,,after/feasibility-default-390-light-view.png
+Spending outcomes and plans,limits-default,1440,dark,../m71-polish/after/limits-default-1440-dark-view.png,after/limits-default-1440-dark-view.png
+Spending outcomes and plans,limits-default,390,light,../m71-polish/after/limits-default-390-light-view.png,after/limits-default-390-light-view.png
+Spending outcomes and plans,observations-default,1440,dark,,after/observations-default-1440-dark-view.png
+Spending outcomes and plans,observations-default,390,light,,after/observations-default-390-light-view.png
+Spending outcomes and plans,release,1440,dark,,after/release-1440-dark-view.png
+Spending outcomes and plans,release,390,light,,after/release-390-light-view.png
+Spending outcomes and plans,spending-default,1440,dark,,after/spending-default-1440-dark-view.png
+Spending outcomes and plans,spending-default,1440,light,,after/spending-default-1440-light-view.png
+Spending outcomes and plans,spending-default,390,dark,,after/spending-default-390-dark-view.png
+Spending outcomes and plans,spending-default,390,light,,after/spending-default-390-light-view.png
+Spending outcomes and plans,what-if-default,1440,dark,,after/what-if-default-1440-dark-view.png
+Spending outcomes and plans,what-if-default,390,light,,after/what-if-default-390-light-view.png
+Spending outcomes and plans,wishlist-default,1440,dark,,after/wishlist-default-1440-dark-view.png
+Spending outcomes and plans,wishlist-default,390,light,,after/wishlist-default-390-light-view.png
+Grow and progress,grow-default,1440,dark,../m71-polish/after/grow-default-1440-dark-view.png,after/grow-default-1440-dark-view.png
+Grow and progress,grow-default,1440,light,../m71-polish/after/grow-default-1440-light-view.png,after/grow-default-1440-light-view.png
+Grow and progress,grow-default,390,dark,../m71-polish/after/grow-default-390-dark-view.png,after/grow-default-390-dark-view.png
+Grow and progress,grow-default,390,light,../m71-polish/after/grow-default-390-light-view.png,after/grow-default-390-light-view.png
+Grow and progress,growth-loss,1440,dark,../m71-polish/after/growth-loss-1440-dark-view.png,after/growth-loss-1440-dark-view.png
+Grow and progress,growth-loss,390,light,../m71-polish/after/growth-loss-390-light-view.png,after/growth-loss-390-light-view.png
+Grow and progress,level-up,390,light,,after/level-up-390-light-view.png
+Grow and progress,progress-default,1440,dark,../m71-polish/after/progress-default-1440-dark-view.png,after/progress-default-1440-dark-view.png
+Grow and progress,progress-default,390,light,../m71-polish/after/progress-default-390-light-view.png,after/progress-default-390-light-view.png
+Grow and progress,sandbox,1440,dark,../m71-polish/after/sandbox-1440-dark-view.png,after/sandbox-1440-dark-view.png
+Grow and progress,sandbox,390,light,../m71-polish/after/sandbox-390-light-view.png,after/sandbox-390-light-view.png
+"Wallets, borrowing and future money",debts-default,1440,dark,../m71-polish/after/debts-default-1440-dark-view.png,after/debts-default-1440-dark-view.png
+"Wallets, borrowing and future money",debts-default,390,light,../m71-polish/after/debts-default-390-light-view.png,after/debts-default-390-light-view.png
+"Wallets, borrowing and future money",forecast-default,1440,dark,,after/forecast-default-1440-dark-view.png
+"Wallets, borrowing and future money",forecast-default,390,light,,after/forecast-default-390-light-view.png
+"Wallets, borrowing and future money",regular-default,1440,dark,../m71-polish/after/regular-default-1440-dark-view.png,after/regular-default-1440-dark-view.png
+"Wallets, borrowing and future money",regular-default,390,light,../m71-polish/after/regular-default-390-light-view.png,after/regular-default-390-light-view.png
+"Wallets, borrowing and future money",review-repayment,1440,dark,../m71-polish/after/review-repayment-1440-dark-view.png,after/review-repayment-1440-dark-view.png
+"Wallets, borrowing and future money",review-repayment,390,light,../m71-polish/after/review-repayment-390-light-view.png,after/review-repayment-390-light-view.png
+"Wallets, borrowing and future money",wallets-default,1440,dark,../m71-polish/after/wallets-default-1440-dark-view.png,after/wallets-default-1440-dark-view.png
+"Wallets, borrowing and future money",wallets-default,390,light,../m71-polish/after/wallets-default-390-light-view.png,after/wallets-default-390-light-view.png

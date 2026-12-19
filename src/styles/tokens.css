@@ -1,0 +1,225 @@
+/* MoneyWise M8.2 Design Tokens — neutral Midnight & Lime palette (WCAG AA verified).
+   Preserves reference/design-tokens.css as read-only reference.
+   System is default; html[data-theme="light"|"dark"|"system"] set before paint. */
+:root {
+  color-scheme: light;
+
+  /* Neutrals & surfaces */
+  --mw-canvas: #F7F8F5;
+  --mw-surface: #FFFFFF;
+  --mw-surface-raised: #FFFFFF;
+  --mw-surface-subtle: #F0F1EE;
+  --mw-ink: #171A17;
+  --mw-muted: #59605A;
+
+  /* Brand & primary actions */
+  --mw-primary: #171A17;
+  --mw-on-primary: #FFFFFF;
+  --mw-accent: #D4F478;
+  --mw-accent-soft: #ECF6CF;
+  --mw-accent-ink: #273A08;
+  --mw-accent-stroke: #8AB336;
+  --mw-on-accent: #171A17;
+
+  /* Midnight hero (distinct in both light & dark) */
+  --mw-hero: #141915;
+  --mw-hero-border: #2B342D;
+  --mw-hero-divider: #2F3A32;
+  --mw-hero-muted: #C2CDC4;
+  --mw-hero-track: #344038;
+  --mw-on-hero: #F7F8F5;
+
+  /* Borders & focus */
+  --mw-border: #E2E5E0;
+  --mw-control: #767E76;
+  --mw-focus: #2B4C8C;
+
+  /* Semantic text (AA >= 5.4:1 on paired bg & surface) + non-text fills (AA >= 3.5:1) */
+  --mw-success: #1F6E4C;
+  --mw-success-fill: #32976B;
+  --mw-success-bg: #EAF4EF;
+  --mw-warning: #8A5409;
+  --mw-warning-fill: #B87B14;
+  --mw-warning-bg: #FDF3DF;
+  --mw-danger: #B42E2E;
+  --mw-danger-fill: #D96363;
+  --mw-danger-bg: #FCECEC;
+  --mw-info: #3B5191;
+  --mw-info-fill: #7184BE;
+  --mw-info-bg: #EDF1FA;
+
+  /* Allocation & categorical chart palette */
+  --mw-alloc-reserved: #D4F478;
+  --mw-alloc-owed: #E4AC50;
+  --mw-alloc-essentials: #9CB2EC;
+  --mw-alloc-flexible: #7BC4A4;
+  --mw-chart-1: #2F6F4E;
+  --mw-chart-2: #B07022;
+  --mw-chart-3: #4E67A6;
+  --mw-chart-4: #914B78;
+  --mw-chart-5: #667268;
+
+  /* Typography */
+  --mw-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mw-text-compact: .8125rem;
+  --mw-text-secondary: .875rem;
+  --mw-text-body: 1rem;
+  --mw-text-section: 1.1875rem;
+  --mw-text-page: clamp(1.5rem, 2.5vw, 1.875rem);
+  --mw-text-metric: clamp(1.4rem, 2.4vw, 1.75rem);
+  --mw-text-hero: clamp(2.4rem, 5.8vw, 3.35rem);
+
+  /* Spacing scale (4/8 base) */
+  --mw-space-1: .25rem;
+  --mw-space-2: .5rem;
+  --mw-space-3: .75rem;
+  --mw-space-4: 1rem;
+  --mw-space-5: 1.25rem;
+  --mw-space-6: 1.5rem;
+  --mw-space-8: 2rem;
+  --mw-space-10: 2.5rem;
+  --mw-space-12: 3rem;
+  --mw-space-16: 4rem;
+
+  /* Concentric radii */
+  --mw-radius-sm: .625rem;
+  --mw-radius-md: .75rem;
+  --mw-radius-lg: 1.25rem;
+  --mw-radius-pill: 999px;
+
+  /* Layout & targets */
+  --mw-touch: 44px;
+  --mw-field-height: 48px;
+  --mw-sidebar: 232px;
+  --mw-content-max: 1200px;
+
+  /* Motion tokens */
+  --mw-motion-press: 110ms;
+  --mw-motion-fast: 130ms;
+  --mw-motion-select: 160ms;
+  --mw-motion-panel: 200ms;
+  --mw-motion-chart: 240ms;
+  --mw-motion-celebrate: 520ms;
+  --mw-ease: cubic-bezier(.2, .8, .2, 1);
+
+  /* Shadows (overlays only) */
+  --mw-shadow-overlay: 0 12px 36px rgb(12 18 14 / .16);
+  --mw-shadow-hero: 0 1px 0 rgb(255 255 255 / .06) inset;
+  --mw-scrim: rgb(10 17 12 / .48);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --mw-canvas: #111512;
+  --mw-surface: #1B201C;
+  --mw-surface-raised: #242B26;
+  --mw-surface-subtle: #232A25;
+  --mw-ink: #F2F4F0;
+  --mw-muted: #A6B0A7;
+  --mw-primary: #D4F478;
+  --mw-on-primary: #111512;
+  --mw-accent-soft: #26311A;
+  --mw-accent-ink: #D4F478;
+  --mw-accent-stroke: #B2D65E;
+  --mw-hero: #1E2720;
+  --mw-hero-border: #3B4B3F;
+  --mw-hero-divider: #334036;
+  --mw-hero-muted: #C2CDC4;
+  --mw-hero-track: #344038;
+  --mw-border: #2F3831;
+  --mw-control: #768277;
+  --mw-focus: #D4F478;
+  --mw-success: #6FD1A3;
+  --mw-success-fill: #4EB888;
+  --mw-success-bg: #162B22;
+  --mw-warning: #F0C46B;
+  --mw-warning-fill: #E4AC50;
+  --mw-warning-bg: #332713;
+  --mw-danger: #F49797;
+  --mw-danger-fill: #E57A7A;
+  --mw-danger-bg: #3A1D1D;
+  --mw-info: #A4B6EC;
+  --mw-info-fill: #8CA0D8;
+  --mw-info-bg: #1E253A;
+  --mw-chart-1: #93D29D;
+  --mw-chart-2: #F0C46B;
+  --mw-chart-3: #9FBDF3;
+  --mw-chart-4: #E3ABD3;
+  --mw-chart-5: #A6B3A8;
+  --mw-shadow-overlay: 0 14px 40px rgb(0 0 0 / .42);
+  --mw-shadow-hero: 0 1px 0 rgb(212 244 120 / .08) inset;
+  --mw-scrim: rgb(0 0 0 / .62);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]), :root[data-theme="system"] {
+    color-scheme: dark;
+    --mw-canvas: #111512;
+    --mw-surface: #1B201C;
+    --mw-surface-raised: #242B26;
+    --mw-surface-subtle: #232A25;
+    --mw-ink: #F2F4F0;
+    --mw-muted: #A6B0A7;
+    --mw-primary: #D4F478;
+    --mw-on-primary: #111512;
+    --mw-accent-soft: #26311A;
+    --mw-accent-ink: #D4F478;
+    --mw-accent-stroke: #B2D65E;
+    --mw-hero: #1E2720;
+    --mw-hero-border: #3B4B3F;
+    --mw-hero-divider: #334036;
+    --mw-hero-muted: #C2CDC4;
+    --mw-hero-track: #344038;
+    --mw-border: #2F3831;
+    --mw-control: #768277;
+    --mw-focus: #D4F478;
+    --mw-success: #6FD1A3;
+    --mw-success-fill: #4EB888;
+    --mw-success-bg: #162B22;
+    --mw-warning: #F0C46B;
+    --mw-warning-fill: #E4AC50;
+    --mw-warning-bg: #332713;
+    --mw-danger: #F49797;
+    --mw-danger-fill: #E57A7A;
+    --mw-danger-bg: #3A1D1D;
+    --mw-info: #A4B6EC;
+    --mw-info-fill: #8CA0D8;
+    --mw-info-bg: #1E253A;
+    --mw-chart-1: #93D29D;
+    --mw-chart-2: #F0C46B;
+    --mw-chart-3: #9FBDF3;
+    --mw-chart-4: #E3ABD3;
+    --mw-chart-5: #A6B3A8;
+    --mw-shadow-overlay: 0 14px 40px rgb(0 0 0 / .42);
+    --mw-shadow-hero: 0 1px 0 rgb(212 244 120 / .08) inset;
+    --mw-scrim: rgb(0 0 0 / .62);
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --mw-text-section: 1.3125rem;
+    --mw-field-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --mw-motion-press: 0ms;
+    --mw-motion-fast: 0ms;
+    --mw-motion-select: 0ms;
+    --mw-motion-panel: 0ms;
+    --mw-motion-chart: 0ms;
+    --mw-motion-celebrate: 0ms;
+  }
+}
+
+.mw-focusable:focus-visible {
+  outline: 2px solid var(--mw-focus);
+  outline-offset: 2px;
+}
+
+.mw-money {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
